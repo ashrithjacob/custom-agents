@@ -27,9 +27,9 @@
 		"includes": [
 			"packages/*/src/**/*.ts",
 			"packages/*/test/**/*.ts",
-			"packages/session-backends/*/src/**/*.ts",
-			"packages/session-backends/*/test/**/*.ts",
-			"packages/coding-agent/examples/**/*.ts",
+			"core/session-sqlite/src/**/*.ts",
+			"core/session-sqlite/test/**/*.ts",
+			"agents/coding/examples/**/*.ts",
 			"!**/node_modules/**/*",
 			"!**/test-sessions.ts",
 			"!**/models.generated.ts",

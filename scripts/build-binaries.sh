@@ -12,10 +12,10 @@
 #   --skip-build         Skip the package build
 #   --offline-model-data Build with bundled model data instead of refreshing it
 #   --platform <name>    Build only for specified platform (darwin-arm64, darwin-x64, linux-x64, linux-arm64, windows-x64, windows-arm64)
-#   --out <dir>          Output directory (default: packages/coding-agent/binaries)
+#   --out <dir>          Output directory (default: agents/coding/binaries)
 #
 # Output:
-#   packages/coding-agent/binaries/
+#   agents/coding/binaries/
 #     pi-darwin-arm64.tar.gz
 #     pi-darwin-x64.tar.gz
 #     pi-linux-x64.tar.gz
@@ -81,7 +81,7 @@ if [[ -n "$PLATFORM" ]]; then
 fi
 
 if [[ -z "$OUTPUT_DIR" ]]; then
-    OUTPUT_DIR="packages/coding-agent/binaries"
+    OUTPUT_DIR="agents/coding/binaries"
 fi
 if [[ "$OUTPUT_DIR" != /* ]]; then
     OUTPUT_DIR="$(pwd)/$OUTPUT_DIR"
@@ -96,7 +96,7 @@ fi
 
 if [[ "$SKIP_DEPS" == "false" ]]; then
     echo "==> Installing cross-platform native bindings..."
-    CLIPBOARD_VERSION=$(node -p "require('./packages/coding-agent/package.json').optionalDependencies['@mariozechner/clipboard']")
+    CLIPBOARD_VERSION=$(node -p "require('./agents/coding/package.json').optionalDependencies['@mariozechner/clipboard']")
     # npm ci only installs optional deps for the current platform. Install the
     # cross-platform packages in isolation so npm does not re-resolve and mutate
     # the workspace dependency graph, which can trigger npm/arborist failures.
@@ -146,7 +146,7 @@ else
 fi
 
 echo "==> Building binaries..."
-cd packages/coding-agent
+cd agents/coding
 
 # Clean previous builds
 rm -rf "$OUTPUT_DIR"

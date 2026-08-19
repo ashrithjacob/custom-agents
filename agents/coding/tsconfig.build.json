@@ -1,0 +1,19 @@
+{
+	"extends": "../../tsconfig.base.json",
+	"compilerOptions": {
+		"outDir": "./dist",
+		"paths": {
+			"@ash/core-agent": ["../agent/dist/index.d.ts"],
+			"@ash/core-agent/*": ["../agent/dist/*.d.ts"],
+			"@ash/core-ai": ["../ai/dist/index.d.ts"],
+			"@ash/core-ai/*": ["../ai/dist/*.d.ts", "../ai/dist/providers/*.d.ts"],
+			"@ash/core-client": ["../client/dist/index.d.ts"],
+			"@ash/core-protocol": ["../protocol/dist/index.d.ts"],
+			"@ash/tui": ["../tui/dist/index.d.ts"],
+			"@ash/tui/*": ["../tui/dist/*.d.ts", "../tui/dist/components/*.d.ts"]
+		},
+		"rootDir": "./src"
+	},
+	"include": ["src/**/*.ts", "src/**/*.d.ts"],
+	"exclude": ["node_modules", "dist"]
+}

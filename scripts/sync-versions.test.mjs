@@ -28,15 +28,15 @@ function runSyncVersions(root) {
 test("synchronizes private dependencies without touching registry aliases, generated manifests, or published lockstep", async () => {
 	const root = await mkdtemp(join(tmpdir(), "pi-sync-versions-"));
 	try {
-		await writeManifest(root, "packages/ai", {
+		await writeManifest(root, "core/ai", {
 			name: "@earendil-works/pi-ai",
 			version: "2.0.0",
 		});
-		await writeManifest(root, "packages/coding-agent", {
+		await writeManifest(root, "agents/coding", {
 			name: "@earendil-works/pi-coding-agent",
 			version: "2.0.0",
 		});
-		await writeManifest(root, "packages/evals", {
+		await writeManifest(root, "core/evals", {
 			name: "@earendil-works/pi-evals",
 			version: "9.9.9",
 			private: true,
@@ -45,7 +45,7 @@ test("synchronizes private dependencies without touching registry aliases, gener
 				"@mariozechner/pi-ai": "npm:@earendil-works/pi-ai@1.0.0",
 			},
 		});
-		await writeManifest(root, "packages/coding-agent/install-lock", {
+		await writeManifest(root, "agents/coding/install-lock", {
 			name: "generated-install-lock",
 			version: "0.0.0",
 			private: true,
@@ -57,13 +57,13 @@ test("synchronizes private dependencies without touching registry aliases, gener
 		const result = runSyncVersions(root);
 		assert.equal(result.status, 0, result.stderr);
 
-		const evalsManifest = await readManifest(root, "packages/evals");
+		const evalsManifest = await readManifest(root, "core/evals");
 		assert.equal(evalsManifest.dependencies["@earendil-works/pi-coding-agent"], "^2.0.0");
 		assert.equal(evalsManifest.dependencies["@mariozechner/pi-ai"], "npm:@earendil-works/pi-ai@1.0.0");
-		const generatedManifest = await readManifest(root, "packages/coding-agent/install-lock");
+		const generatedManifest = await readManifest(root, "agents/coding/install-lock");
 		assert.equal(generatedManifest.dependencies["@earendil-works/pi-coding-agent"], "^1.0.0");
 
-		await writeManifest(root, "packages/ai", {
+		await writeManifest(root, "core/ai", {
 			name: "@earendil-works/pi-ai",
 			version: "3.0.0",
 		});

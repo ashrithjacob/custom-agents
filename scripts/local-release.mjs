@@ -6,15 +6,15 @@ import { isAbsolute, join, relative, resolve } from "node:path";
 import { spawnSync } from "node:child_process";
 
 const packages = [
-	{ directory: "packages/telemetry", name: "@earendil-works/pi-telemetry" },
-	{ directory: "packages/ai", name: "@earendil-works/pi-ai" },
+	{ directory: "core/telemetry", name: "@earendil-works/pi-telemetry" },
+	{ directory: "core/ai", name: "@earendil-works/pi-ai" },
 	{ directory: "packages/tui", name: "@earendil-works/pi-tui" },
-	{ directory: "packages/agent", name: "@earendil-works/pi-agent-core" },
-	{ directory: "packages/protocol", name: "@earendil-works/pi-protocol" },
-	{ directory: "packages/client", name: "@earendil-works/pi-client" },
-	{ directory: "packages/session-backends/sqlite-node", name: "@earendil-works/pi-session-backend-sqlite-node" },
-	{ directory: "packages/server", name: "@earendil-works/pi-server" },
-	{ directory: "packages/coding-agent", name: "@earendil-works/pi-coding-agent" },
+	{ directory: "core/agent", name: "@earendil-works/pi-agent-core" },
+	{ directory: "core/protocol", name: "@earendil-works/pi-protocol" },
+	{ directory: "core/client", name: "@earendil-works/pi-client" },
+	{ directory: "core/session-sqlite", name: "@earendil-works/pi-session-backend-sqlite-node" },
+	{ directory: "core/server", name: "@earendil-works/pi-server" },
+	{ directory: "agents/coding", name: "@earendil-works/pi-coding-agent" },
 ];
 
 function printUsage() {
@@ -226,7 +226,7 @@ if (!options.skipCheck) {
 
 for (const pkg of packages) {
 	run("npm", ["run", "clean"], { cwd: pkg.directory });
-	run("npm", ["run", pkg.directory === "packages/ai" ? "build:offline" : "build"], { cwd: pkg.directory });
+	run("npm", ["run", pkg.directory === "core/ai" ? "build:offline" : "build"], { cwd: pkg.directory });
 }
 
 if (!options.skipTest) {

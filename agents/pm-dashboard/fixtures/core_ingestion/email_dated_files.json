@@ -1,0 +1,802 @@
+{
+  "schema_version": "core-dated-files-v1",
+  "generated_at": "2026-08-03T22:30:08.854121+00:00",
+  "source_manifest": "/home/ash/github/digital-edge/data/core_ingestion/email_sources.json",
+  "clean_markdown_dir": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean",
+  "file_count": 33,
+  "missing_clean_markdown_count": 0,
+  "records": [
+    {
+      "source_file": "Email: Digital Edge Weekly Digest",
+      "source_path": "Outlook/email_2026-08-03_Digital Edge Weekly Digest_cca29b1754e6.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-08-03_Digital Edge Weekly Digest_cca29b1754e6.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AAMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAAAAADKr8w2bwbsRoony38KrWl%2FBwCF6rvRQ4IURrg7%2FqzLdkCzAAAAAAEMAACF6rvRQ4IURrg7%2FqzLdkCzAAAzwGn2AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "d82dbf53a52b6b1403ba57d3e7f9e387c458fe4a2e35e1a43ca1eeef94bdf921",
+      "source_created_at": "2026-08-03T14:48:29Z",
+      "source_modified_at": "2026-08-03T14:48:29Z",
+      "document_date": "2026-08-03",
+      "date_basis": "created",
+      "date_evidence": "2026-08-03T14:48:29Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-08-03",
+          "basis": "created",
+          "evidence": "2026-08-03T14:48:29Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Planned maintenance for HK office on July 30",
+      "source_path": "Outlook/email_2026-07-29_Planned maintenance for HK office on July 30_f6ab5f6b9a4a.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-07-29_Planned maintenance for HK office on July 30_f6ab5f6b9a4a.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AAMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAAAAADKr8w2bwbsRoony38KrWl%2FBwCF6rvRQ4IURrg7%2FqzLdkCzAAAAAAEMAACF6rvRQ4IURrg7%2FqzLdkCzAAAxZFXrAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "433cc630ee3c8c042a8c6d0a79caf08e731e8b123dc969ea1e153dade4dc1af2",
+      "source_created_at": "2026-07-29T02:12:39Z",
+      "source_modified_at": "2026-07-29T02:12:39Z",
+      "document_date": "2026-07-29",
+      "date_basis": "created",
+      "date_evidence": "2026-07-29T02:12:39Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-07-29",
+          "basis": "created",
+          "evidence": "2026-07-29T02:12:39Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Digital Edge Weekly Digest",
+      "source_path": "Outlook/email_2026-07-27_Digital Edge Weekly Digest_278f49212a51.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-07-27_Digital Edge Weekly Digest_278f49212a51.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AAMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAAAAADKr8w2bwbsRoony38KrWl%2FBwCF6rvRQ4IURrg7%2FqzLdkCzAAAAAAEMAACF6rvRQ4IURrg7%2FqzLdkCzAAAv49kTAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "9436efad5e0c78613802853bb8fc08f27f7970196f18339ae21affe65367c2b2",
+      "source_created_at": "2026-07-27T14:55:23Z",
+      "source_modified_at": "2026-07-27T14:55:23Z",
+      "document_date": "2026-07-27",
+      "date_basis": "created",
+      "date_evidence": "2026-07-27T14:55:23Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-07-27",
+          "basis": "created",
+          "evidence": "2026-07-27T14:55:23Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Digital Edge Weekly Digest",
+      "source_path": "Outlook/email_2026-07-20_Digital Edge Weekly Digest_30f827d22283.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-07-20_Digital Edge Weekly Digest_30f827d22283.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AAMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAAAAADKr8w2bwbsRoony38KrWl%2FBwCF6rvRQ4IURrg7%2FqzLdkCzAAAAAAEMAACF6rvRQ4IURrg7%2FqzLdkCzAAAr3RMpAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "098a08202f1b2d9857271c82dab680bf66d35bc508c986f13172cc10ff848c91",
+      "source_created_at": "2026-07-20T14:56:53Z",
+      "source_modified_at": "2026-07-20T14:56:53Z",
+      "document_date": "2026-07-20",
+      "date_basis": "created",
+      "date_evidence": "2026-07-20T14:56:53Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-07-20",
+          "basis": "created",
+          "evidence": "2026-07-20T14:56:53Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Gideon Tsang (Contractor) shared \"JKT2 BytePlus Point List Template WSR\" with you",
+      "source_path": "Outlook/email_2026-07-15_Gideon Tsang -Contractor- shared -JKT2 BytePlus Point List Template WS_45dd9bdaab60.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-07-15_Gideon Tsang -Contractor- shared -JKT2 BytePlus Point List Template WS_45dd9bdaab60.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AAMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAAAAADKr8w2bwbsRoony38KrWl%2FBwCF6rvRQ4IURrg7%2FqzLdkCzAAAAAAEMAACF6rvRQ4IURrg7%2FqzLdkCzAAAn7b26AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "db95ef38dad4bc2c9d8f5083000f4173ac6a1c184a438b69b042d1afa2db9da3",
+      "source_created_at": "2026-07-15T08:47:30Z",
+      "source_modified_at": "2026-07-15T08:47:30Z",
+      "document_date": "2026-07-15",
+      "date_basis": "created",
+      "date_evidence": "2026-07-15T08:47:30Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-07-15",
+          "basis": "created",
+          "evidence": "2026-07-15T08:47:30Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "JKT2 BytePlus Point List Template WSR.xlsx",
+      "source_path": "Outlook/email_2026-07-15_Gideon Tsang -Contractor- shared -JKT2 BytePlus Point List Template WS_45dd9bdaab60__document_link_JKT2 BytePlus Point List Template WSR_ee733e7baa.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-07-15_Gideon Tsang -Contractor- shared -JKT2 BytePlus Point List Template WS_45dd9bdaab60__document_link_JKT2 BytePlus Point List Template WSR_ee733e7baa.md",
+      "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B75B69B5A-AEED-434B-B87D-A394151BDD3A%7D&file=JKT2%20BytePlus%20Point%20List%20Template%20WSR.xlsx&action=default&mobileredirect=true",
+      "extension": ".xlsx",
+      "content_hash": "38fc8631573ee65b821e01e606f29acc0efac4b21d0b2076d70801cc7f2b4283",
+      "source_created_at": "2026-07-15T08:47:30Z",
+      "source_modified_at": "2026-07-15T08:47:30Z",
+      "document_date": "2026-07-15",
+      "date_basis": "created",
+      "date_evidence": "2026-07-15T08:47:30Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-07-15",
+          "basis": "created",
+          "evidence": "2026-07-15T08:47:30Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: 3 ways to get more from Copilot at work",
+      "source_path": "Outlook/email_2026-06-30_3 ways to get more from Copilot at work_df3a797c8244.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-30_3 ways to get more from Copilot at work_df3a797c8244.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AAMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAAAAADKr8w2bwbsRoony38KrWl%2FBwCF6rvRQ4IURrg7%2FqzLdkCzAAAAAAEMAACF6rvRQ4IURrg7%2FqzLdkCzAAAdCOw5AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "0ff58cb5063f040b2ee1a88a4f6f31d4d75d5fb0eb002c30afd6e83ea462d52f",
+      "source_created_at": "2026-06-30T03:12:40Z",
+      "source_modified_at": "2026-06-30T03:12:40Z",
+      "document_date": "2026-06-30",
+      "date_basis": "created",
+      "date_evidence": "2026-06-30T03:12:40Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-30",
+          "basis": "created",
+          "evidence": "2026-06-30T03:12:40Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: FW: NetSuite Korea - Foreign Currency Revaluation",
+      "source_path": "Outlook/email_2026-06-26_FW- NetSuite Korea - Foreign Currency Revaluation_ad12c3f4dd78.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-26_FW- NetSuite Korea - Foreign Currency Revaluation_ad12c3f4dd78.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AAMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAAAAADKr8w2bwbsRoony38KrWl%2FBwCF6rvRQ4IURrg7%2FqzLdkCzAAAAAAEMAACF6rvRQ4IURrg7%2FqzLdkCzAAAbUCjwAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "45e2ec9b3c188ba40544c8f99c2fc3c7508dc1dab3409d9823babcd9eadd020e",
+      "source_created_at": "2026-06-26T09:42:24Z",
+      "source_modified_at": "2026-06-26T09:42:24Z",
+      "document_date": "2026-06-26",
+      "date_basis": "created",
+      "date_evidence": "2026-06-26T09:42:24Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-26",
+          "basis": "created",
+          "evidence": "2026-06-26T09:42:24Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Travel to India - Flight and Hotel Booking Procedure",
+      "source_path": "Outlook/email_2026-06-25_Travel to India - Flight and Hotel Booking Procedure_d74bb4aaed7d.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-25_Travel to India - Flight and Hotel Booking Procedure_d74bb4aaed7d.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AAMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAAAAADKr8w2bwbsRoony38KrWl%2FBwCF6rvRQ4IURrg7%2FqzLdkCzAAAAAAEMAACF6rvRQ4IURrg7%2FqzLdkCzAAAaEgEKAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "50164acc8079104c24ad6b9e2eef96e4f51398bca2d1d561d62347842d8c54b6",
+      "source_created_at": "2026-06-25T02:39:03Z",
+      "source_modified_at": "2026-06-25T02:39:03Z",
+      "document_date": "2026-06-25",
+      "date_basis": "created",
+      "date_evidence": "2026-06-25T02:39:03Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-25",
+          "basis": "created",
+          "evidence": "2026-06-25T02:39:03Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Digital Edge Weekly Digest",
+      "source_path": "Outlook/email_2026-06-22_Digital Edge Weekly Digest_47337f100e8f.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-22_Digital Edge Weekly Digest_47337f100e8f.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AAMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAAAAADKr8w2bwbsRoony38KrWl%2FBwCF6rvRQ4IURrg7%2FqzLdkCzAAAAAAEMAACF6rvRQ4IURrg7%2FqzLdkCzAAAZT1bfAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "99860e729de2bd19b9c9282a734c8494db1e11392f594be4f6fa155fd29ea48a",
+      "source_created_at": "2026-06-22T14:10:55Z",
+      "source_modified_at": "2026-06-22T14:10:55Z",
+      "document_date": "2026-06-22",
+      "date_basis": "created",
+      "date_evidence": "2026-06-22T14:10:55Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-22",
+          "basis": "created",
+          "evidence": "2026-06-22T14:10:55Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Digital Edge Weekly Digest",
+      "source_path": "Outlook/email_2026-06-16_Digital Edge Weekly Digest_94877a81f164.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-16_Digital Edge Weekly Digest_94877a81f164.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AAMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAAAAADKr8w2bwbsRoony38KrWl%2FBwCF6rvRQ4IURrg7%2FqzLdkCzAAAAAAEMAACF6rvRQ4IURrg7%2FqzLdkCzAAAT4cl6AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "b3d99917790257b944e4bc113b69dee7da69899fddb170133dcf5fa6ecd2a7fc",
+      "source_created_at": "2026-06-16T02:40:27Z",
+      "source_modified_at": "2026-06-16T02:40:27Z",
+      "document_date": "2026-06-16",
+      "date_basis": "created",
+      "date_evidence": "2026-06-16T02:40:27Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-16",
+          "basis": "created",
+          "evidence": "2026-06-16T02:40:27Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Team Update: Olivier Puyraud  ",
+      "source_path": "Outlook/email_2026-06-15_Team Update- Olivier Puyraud_4162af46761b.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-15_Team Update- Olivier Puyraud_4162af46761b.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AAMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAAAAADKr8w2bwbsRoony38KrWl%2FBwCF6rvRQ4IURrg7%2FqzLdkCzAAAAAAEMAACF6rvRQ4IURrg7%2FqzLdkCzAAAT4cl5AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "73d189d627486fe8f9de192cd73be73f5df6d208f16e3ef09d657dca71110cc8",
+      "source_created_at": "2026-06-15T12:43:08Z",
+      "source_modified_at": "2026-06-15T12:43:08Z",
+      "document_date": "2026-06-15",
+      "date_basis": "created",
+      "date_evidence": "2026-06-15T12:43:08Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-15",
+          "basis": "created",
+          "evidence": "2026-06-15T12:43:08Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Digital Edge Weekly Digest",
+      "source_path": "Outlook/email_2026-06-08_Digital Edge Weekly Digest_606f4db2d5c0.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-08_Digital Edge Weekly Digest_606f4db2d5c0.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AAMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAAAAADKr8w2bwbsRoony38KrWl%2FBwCF6rvRQ4IURrg7%2FqzLdkCzAAAAAAEMAACF6rvRQ4IURrg7%2FqzLdkCzAAAQHoG9AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "942db8ba1877d12de8d81f370d00ff172f01e2f470804385e1ca43c925e2d6f9",
+      "source_created_at": "2026-06-08T19:40:30Z",
+      "source_modified_at": "2026-06-08T19:40:30Z",
+      "document_date": "2026-06-08",
+      "date_basis": "created",
+      "date_evidence": "2026-06-08T19:40:30Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-08",
+          "basis": "created",
+          "evidence": "2026-06-08T19:40:30Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Freda Ho is trying to reach you in Microsoft Teams",
+      "source_path": "Outlook/email_2026-06-04_Freda Ho is trying to reach you in Microsoft Teams_0197653f8789.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-04_Freda Ho is trying to reach you in Microsoft Teams_0197653f8789.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AAMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAAAAADKr8w2bwbsRoony38KrWl%2FBwCF6rvRQ4IURrg7%2FqzLdkCzAAAAAAEMAACF6rvRQ4IURrg7%2FqzLdkCzAAAMrhYDAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "5d567b4c94a30c6cb29296346591bf65b87683794e00c22c31b6e327745b47b3",
+      "source_created_at": "2026-06-04T08:36:55Z",
+      "source_modified_at": "2026-06-04T08:36:55Z",
+      "document_date": "2026-06-04",
+      "date_basis": "created",
+      "date_evidence": "2026-06-04T08:36:55Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-04",
+          "basis": "created",
+          "evidence": "2026-06-04T08:36:55Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Farewell and goodbye",
+      "source_path": "Outlook/email_2026-06-03_Farewell and goodbye_be6731fcd0a8.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-03_Farewell and goodbye_be6731fcd0a8.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AAMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAAAAADKr8w2bwbsRoony38KrWl%2FBwCF6rvRQ4IURrg7%2FqzLdkCzAAAAAAEMAACF6rvRQ4IURrg7%2FqzLdkCzAAAMh5bnAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "39adfb6ea5de9ed98ba561f9a28546215e9faa1a9e5317301db676eed6e82356",
+      "source_created_at": "2026-06-03T06:58:06Z",
+      "source_modified_at": "2026-06-03T06:58:06Z",
+      "document_date": "2026-06-03",
+      "date_basis": "created",
+      "date_evidence": "2026-06-03T06:58:06Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-03",
+          "basis": "created",
+          "evidence": "2026-06-03T06:58:06Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Freda Ho shared the folder \"06. Management Updates\" with you",
+      "source_path": "Outlook/email_2026-06-03_Freda Ho shared the folder -06. Management Updates- with you_89b229ca4cc1.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-03_Freda Ho shared the folder -06. Management Updates- with you_89b229ca4cc1.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AAMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAAAAADKr8w2bwbsRoony38KrWl%2FBwCF6rvRQ4IURrg7%2FqzLdkCzAAAAAAEMAACF6rvRQ4IURrg7%2FqzLdkCzAAAMh5boAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": ". management updates\" with you",
+      "content_hash": "bb1b492918d8e0e9b48c001bd93d0bd9d62d9460335e56068433c3d54982a6e8",
+      "source_created_at": "2026-06-03T10:02:20Z",
+      "source_modified_at": "2026-06-03T10:02:20Z",
+      "document_date": "2026-06-03",
+      "date_basis": "created",
+      "date_evidence": "2026-06-03T10:02:20Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-03",
+          "basis": "created",
+          "evidence": "2026-06-03T10:02:20Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Save it once. Access it from anywhere with OneDrive",
+      "source_path": "Outlook/email_2026-06-03_Save it once. Access it from anywhere with OneDrive_2d5bc0ced631.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-03_Save it once. Access it from anywhere with OneDrive_2d5bc0ced631.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AAMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAAAAADKr8w2bwbsRoony38KrWl%2FBwCF6rvRQ4IURrg7%2FqzLdkCzAAAAAAEMAACF6rvRQ4IURrg7%2FqzLdkCzAAAL7tU%2BAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": ". access it from anywhere with onedrive",
+      "content_hash": "848645ca588c9ce61812130834105e9640442bbe3c4126f53156f4e9fc439ec4",
+      "source_created_at": "2026-06-03T01:22:01Z",
+      "source_modified_at": "2026-06-03T01:22:01Z",
+      "document_date": "2026-06-03",
+      "date_basis": "created",
+      "date_evidence": "2026-06-03T01:22:01Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-03",
+          "basis": "created",
+          "evidence": "2026-06-03T01:22:01Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: FW: [EXTERNAL] RE: DocuSign–Salesforce Integration: New Use Case & Budgetary Quote.",
+      "source_path": "Outlook/email_2026-06-02_FW- -EXTERNAL- RE- DocuSign-Salesforce Integration- New Use Case - Bud_5a6ccc4a9aa1.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-02_FW- -EXTERNAL- RE- DocuSign-Salesforce Integration- New Use Case - Bud_5a6ccc4a9aa1.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AQMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAADyq%2FMNm8G7EaKJ8t%2FCq1pfwcAheq70UOCFEa4O%2F6sy3ZAswAAAgEMAAAAheq70UOCFEa4O%2F6sy3ZAswAAAXoThAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "fb97ce044d9077e162c52fcef50b770584fd4850518899fdda571c4646b5e665",
+      "source_created_at": "2026-06-02T02:18:15Z",
+      "source_modified_at": "2026-06-02T02:18:15Z",
+      "document_date": "2026-06-02",
+      "date_basis": "created",
+      "date_evidence": "2026-06-02T02:18:15Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-02",
+          "basis": "created",
+          "evidence": "2026-06-02T02:18:15Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: FW: DE UAT - Sample Capacity Manager test cases ( Last Day for Pre-UAT Feedback ) ",
+      "source_path": "Outlook/email_2026-06-02_FW- DE UAT - Sample Capacity Manager test cases - Last Day for Pre-UAT_1db0b9a32780.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-02_FW- DE UAT - Sample Capacity Manager test cases - Last Day for Pre-UAT_1db0b9a32780.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AQMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAADyq%2FMNm8G7EaKJ8t%2FCq1pfwcAheq70UOCFEa4O%2F6sy3ZAswAAAgEMAAAAheq70UOCFEa4O%2F6sy3ZAswAAAXoThQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "03e1dae5bd18e3a4f1e32eb1c1887000c36927dc454a4db595ccde8ce2030a87",
+      "source_created_at": "2026-06-02T02:19:44Z",
+      "source_modified_at": "2026-06-02T02:19:44Z",
+      "document_date": "2026-06-02",
+      "date_basis": "created",
+      "date_evidence": "2026-06-02T02:19:44Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-02",
+          "basis": "created",
+          "evidence": "2026-06-02T02:19:44Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "DE UAT Chatter Feedback_20260519.xlsx",
+      "source_path": "Outlook/email_2026-06-02_FW- DE UAT - Sample Capacity Manager test cases - Last Day for Pre-UAT_1db0b9a32780__document_link_DE UAT Chatter Feedback_20260519_95d4cefbca.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-02_FW- DE UAT - Sample Capacity Manager test cases - Last Day for Pre-UAT_1db0b9a32780__document_link_DE UAT Chatter Feedback_20260519_95d4cefbca.md",
+      "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B4EC4A480-4671-4327-A942-EE15E8061249%7D&file=DE%20UAT%20Chatter%20Feedback_20260519.xlsx&action=default&mobileredirect=true",
+      "extension": ".xlsx",
+      "content_hash": "1b3d5f93e07dda88dfed71177f1c2518467ffaba0be9679d41d27ceb1787f5df",
+      "source_created_at": "2026-06-02T02:19:44Z",
+      "source_modified_at": "2026-06-02T02:19:44Z",
+      "document_date": "2026-06-02",
+      "date_basis": "created",
+      "date_evidence": "2026-06-02T02:19:44Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-02",
+          "basis": "created",
+          "evidence": "2026-06-02T02:19:44Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: FW: SFDC CRM and Quote-to-Order Implementation - UAT Plan",
+      "source_path": "Outlook/email_2026-06-02_FW- SFDC CRM and Quote-to-Order Implementation - UAT Plan_6ea21f097bed.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-02_FW- SFDC CRM and Quote-to-Order Implementation - UAT Plan_6ea21f097bed.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AQMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAADyq%2FMNm8G7EaKJ8t%2FCq1pfwcAheq70UOCFEa4O%2F6sy3ZAswAAAgEMAAAAheq70UOCFEa4O%2F6sy3ZAswAAAXoTgwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "039e208a937e1525e0f999672a381026c509fb542f8911eb65dbc07803a8ed0b",
+      "source_created_at": "2026-06-02T02:18:03Z",
+      "source_modified_at": "2026-06-02T02:18:03Z",
+      "document_date": "2026-06-02",
+      "date_basis": "created",
+      "date_evidence": "2026-06-02T02:18:03Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-02",
+          "basis": "created",
+          "evidence": "2026-06-02T02:18:03Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "UAT Plan Salesforce June2026.docx",
+      "source_path": "Outlook/email_2026-06-02_FW- SFDC CRM and Quote-to-Order Implementation - UAT Plan_6ea21f097bed__document_attachment_UAT Plan Salesforce June2026_4930141031.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-02_FW- SFDC CRM and Quote-to-Order Implementation - UAT Plan_6ea21f097bed__document_attachment_UAT Plan Salesforce June2026_4930141031.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AQMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAADyq%2FMNm8G7EaKJ8t%2FCq1pfwcAheq70UOCFEa4O%2F6sy3ZAswAAAgEMAAAAheq70UOCFEa4O%2F6sy3ZAswAAAXoTgwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": ".docx",
+      "content_hash": "91efd71745eedb9d7f01a36bde316826db0f1de7a56ef76e57d36972f1ef3994",
+      "source_created_at": "2026-06-02T02:18:03Z",
+      "source_modified_at": "2026-06-02T02:18:03Z",
+      "document_date": "2026-06-02",
+      "date_basis": "created",
+      "date_evidence": "2026-06-02T02:18:03Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-02",
+          "basis": "created",
+          "evidence": "2026-06-02T02:18:03Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Fw: DE x PSGC - NetSuite Project Progress Report (15 May 2026)",
+      "source_path": "Outlook/email_2026-06-02_Fw- DE x PSGC - NetSuite Project Progress Report -15 May 2026_93671a22cb6c.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-02_Fw- DE x PSGC - NetSuite Project Progress Report -15 May 2026_93671a22cb6c.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AQMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAADyq%2FMNm8G7EaKJ8t%2FCq1pfwcAheq70UOCFEa4O%2F6sy3ZAswAAAgEMAAAAheq70UOCFEa4O%2F6sy3ZAswAAAXoThwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "3e87a3955cdfdb7b77eaf4559e799c3ec06eda4cbc2d419521f55d87d6b28e83",
+      "source_created_at": "2026-06-02T02:22:15Z",
+      "source_modified_at": "2026-06-02T02:22:15Z",
+      "document_date": "2026-06-02",
+      "date_basis": "created",
+      "date_evidence": "2026-06-02T02:22:15Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-02",
+          "basis": "created",
+          "evidence": "2026-06-02T02:22:15Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "0229.001-PRJ-Digital Edge [NS ERP Implementation] - Project Plan (Baseline - 15 May 2026).pdf",
+      "source_path": "Outlook/email_2026-06-02_Fw- DE x PSGC - NetSuite Project Progress Report -15 May 2026_93671a22cb6c__document_attachment_0229.001-PRJ-Digital Edge -NS ERP Implementation- - Project_464d2825d1.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-02_Fw- DE x PSGC - NetSuite Project Progress Report -15 May 2026_93671a22cb6c__document_attachment_0229.001-PRJ-Digital Edge -NS ERP Implementation- - Project_464d2825d1.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AQMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAADyq%2FMNm8G7EaKJ8t%2FCq1pfwcAheq70UOCFEa4O%2F6sy3ZAswAAAgEMAAAAheq70UOCFEa4O%2F6sy3ZAswAAAXoThwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": ".pdf",
+      "content_hash": "2622952a20d21e7a69f64a3c60778b93ad51b519c1998da312cbe630384e1071",
+      "source_created_at": "2026-06-02T02:22:15Z",
+      "source_modified_at": "2026-06-02T02:22:15Z",
+      "document_date": "2026-06-02",
+      "date_basis": "created",
+      "date_evidence": "2026-06-02T02:22:15Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-02",
+          "basis": "created",
+          "evidence": "2026-06-02T02:22:15Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "DE ERP NetSuite Implementation - Weekly Progress Report - 15 May 2026.pdf",
+      "source_path": "Outlook/email_2026-06-02_Fw- DE x PSGC - NetSuite Project Progress Report -15 May 2026_93671a22cb6c__document_attachment_DE ERP NetSuite Implementation - Weekly Progress Report - 15_a6b1bb46d6.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-02_Fw- DE x PSGC - NetSuite Project Progress Report -15 May 2026_93671a22cb6c__document_attachment_DE ERP NetSuite Implementation - Weekly Progress Report - 15_a6b1bb46d6.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AQMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAADyq%2FMNm8G7EaKJ8t%2FCq1pfwcAheq70UOCFEa4O%2F6sy3ZAswAAAgEMAAAAheq70UOCFEa4O%2F6sy3ZAswAAAXoThwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": ".pdf",
+      "content_hash": "e344fccd5be0088209965367be51af8750334b5baf8c3523abac4a6af10ba401",
+      "source_created_at": "2026-06-02T02:22:15Z",
+      "source_modified_at": "2026-06-02T02:22:15Z",
+      "document_date": "2026-06-02",
+      "date_basis": "created",
+      "date_evidence": "2026-06-02T02:22:15Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-02",
+          "basis": "created",
+          "evidence": "2026-06-02T02:22:15Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Fw: DE x PSGC - NetSuite Project Progress Report (22 May 2026)",
+      "source_path": "Outlook/email_2026-06-02_Fw- DE x PSGC - NetSuite Project Progress Report -22 May 2026_1f1a696cdaf0.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-02_Fw- DE x PSGC - NetSuite Project Progress Report -22 May 2026_1f1a696cdaf0.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AQMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAADyq%2FMNm8G7EaKJ8t%2FCq1pfwcAheq70UOCFEa4O%2F6sy3ZAswAAAgEMAAAAheq70UOCFEa4O%2F6sy3ZAswAAAXoThgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "f31dbbaf30afa3743cb70b99d517eac2bad92b3d242220569a8f5abf76af717e",
+      "source_created_at": "2026-06-02T02:21:40Z",
+      "source_modified_at": "2026-06-02T02:21:40Z",
+      "document_date": "2026-06-02",
+      "date_basis": "created",
+      "date_evidence": "2026-06-02T02:21:40Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-02",
+          "basis": "created",
+          "evidence": "2026-06-02T02:21:40Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "0229.001-PRJ-Digital Edge [NS ERP Implementation] - Project Plan (Baseline - 22 May 2026).pdf",
+      "source_path": "Outlook/email_2026-06-02_Fw- DE x PSGC - NetSuite Project Progress Report -22 May 2026_1f1a696cdaf0__document_attachment_0229.001-PRJ-Digital Edge -NS ERP Implementation- - Project_d13f8f74c1.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-02_Fw- DE x PSGC - NetSuite Project Progress Report -22 May 2026_1f1a696cdaf0__document_attachment_0229.001-PRJ-Digital Edge -NS ERP Implementation- - Project_d13f8f74c1.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AQMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAADyq%2FMNm8G7EaKJ8t%2FCq1pfwcAheq70UOCFEa4O%2F6sy3ZAswAAAgEMAAAAheq70UOCFEa4O%2F6sy3ZAswAAAXoThgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": ".pdf",
+      "content_hash": "8abedcc31d1f1ebddc98d6d395de44d3001509a8f72a956ac131623cf99c5d74",
+      "source_created_at": "2026-06-02T02:21:40Z",
+      "source_modified_at": "2026-06-02T02:21:40Z",
+      "document_date": "2026-06-02",
+      "date_basis": "created",
+      "date_evidence": "2026-06-02T02:21:40Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-02",
+          "basis": "created",
+          "evidence": "2026-06-02T02:21:40Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "DE ERP NetSuite Implementation - Weekly Progress Report - 22 May 2026.pptx.pdf",
+      "source_path": "Outlook/email_2026-06-02_Fw- DE x PSGC - NetSuite Project Progress Report -22 May 2026_1f1a696cdaf0__document_attachment_DE ERP NetSuite Implementation - Weekly Progress Report - 22_d7dee8d435.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-02_Fw- DE x PSGC - NetSuite Project Progress Report -22 May 2026_1f1a696cdaf0__document_attachment_DE ERP NetSuite Implementation - Weekly Progress Report - 22_d7dee8d435.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AQMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAADyq%2FMNm8G7EaKJ8t%2FCq1pfwcAheq70UOCFEa4O%2F6sy3ZAswAAAgEMAAAAheq70UOCFEa4O%2F6sy3ZAswAAAXoThgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": ".pdf",
+      "content_hash": "38b9c5bd4bbaeea9ab6ca757f7be32aef739e6a9637f1bdedde9117c1fe29a0f",
+      "source_created_at": "2026-06-02T02:21:40Z",
+      "source_modified_at": "2026-06-02T02:21:40Z",
+      "document_date": "2026-06-02",
+      "date_basis": "created",
+      "date_evidence": "2026-06-02T02:21:40Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-02",
+          "basis": "created",
+          "evidence": "2026-06-02T02:21:40Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Default Directory invited you to access applications within their organization",
+      "source_path": "Outlook/email_2026-06-01_Default Directory invited you to access applications within their orga_ad00be8e7b2f.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-01_Default Directory invited you to access applications within their orga_ad00be8e7b2f.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AQMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAADyq%2FMNm8G7EaKJ8t%2FCq1pfwcAheq70UOCFEa4O%2F6sy3ZAswAAAgEMAAAAheq70UOCFEa4O%2F6sy3ZAswAAAXoTcgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "5cc47cf05fc38c14c5546403f8d74a99bcf87ec31500b141878445f9de56e27e",
+      "source_created_at": "2026-06-01T09:46:10Z",
+      "source_modified_at": "2026-06-01T09:46:10Z",
+      "document_date": "2026-06-01",
+      "date_basis": "created",
+      "date_evidence": "2026-06-01T09:46:10Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-01",
+          "basis": "created",
+          "evidence": "2026-06-01T09:46:10Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Freda Ho shared the folder \"04. Project Status\" with you",
+      "source_path": "Outlook/email_2026-06-01_Freda Ho shared the folder -04. Project Status- with you_8cc4ef54b277.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-01_Freda Ho shared the folder -04. Project Status- with you_8cc4ef54b277.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AQMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAADyq%2FMNm8G7EaKJ8t%2FCq1pfwcAheq70UOCFEa4O%2F6sy3ZAswAAAgEMAAAAheq70UOCFEa4O%2F6sy3ZAswAAAXoTcwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": ". project status\" with you",
+      "content_hash": "ccf36f4a2817fb6ce9c0884cbe76cc2ec46e69a7b84f989fdf8e99acd7d8633b",
+      "source_created_at": "2026-06-01T09:59:13Z",
+      "source_modified_at": "2026-06-01T09:59:13Z",
+      "document_date": "2026-06-01",
+      "date_basis": "created",
+      "date_evidence": "2026-06-01T09:59:13Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-01",
+          "basis": "created",
+          "evidence": "2026-06-01T09:59:13Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Freda Ho shared the folder \"09. Budget Updates\" with you",
+      "source_path": "Outlook/email_2026-06-01_Freda Ho shared the folder -09. Budget Updates- with you_6e0ad7890a33.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-01_Freda Ho shared the folder -09. Budget Updates- with you_6e0ad7890a33.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AQMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAADyq%2FMNm8G7EaKJ8t%2FCq1pfwcAheq70UOCFEa4O%2F6sy3ZAswAAAgEMAAAAheq70UOCFEa4O%2F6sy3ZAswAAAXoTfgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": ". budget updates\" with you",
+      "content_hash": "8d41057af75374fba66b8cf4de58f7e29b995919c8f9fa70a4efaf2ab04db29c",
+      "source_created_at": "2026-06-01T10:35:20Z",
+      "source_modified_at": "2026-06-01T10:35:20Z",
+      "document_date": "2026-06-01",
+      "date_basis": "created",
+      "date_evidence": "2026-06-01T10:35:20Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-01",
+          "basis": "created",
+          "evidence": "2026-06-01T10:35:20Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: Test",
+      "source_path": "Outlook/email_2026-06-01_Test_d8fbff7edc49.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-01_Test_d8fbff7edc49.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AQMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAADyq%2FMNm8G7EaKJ8t%2FCq1pfwcAheq70UOCFEa4O%2F6sy3ZAswAAAgEMAAAAheq70UOCFEa4O%2F6sy3ZAswAAAXoTdAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "e304e07faebb599b31d5969225e3a710f44c28f6e118702392683ba037808a64",
+      "source_created_at": "2026-06-01T10:18:41Z",
+      "source_modified_at": "2026-06-01T10:18:41Z",
+      "document_date": "2026-06-01",
+      "date_basis": "created",
+      "date_evidence": "2026-06-01T10:18:41Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-01",
+          "basis": "created",
+          "evidence": "2026-06-01T10:18:41Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    },
+    {
+      "source_file": "Email: You've joined the Digital Edge Hong Kong group",
+      "source_path": "Outlook/email_2026-06-01_You-ve joined the Digital Edge Hong Kong group_fd6b79a7af24.md",
+      "markdown_path": "/home/ash/github/digital-edge/data/core_ingestion/markdown_clean/Outlook/email_2026-06-01_You-ve joined the Digital Edge Hong Kong group_fd6b79a7af24.md",
+      "source_url": "https://outlook.office365.com/owa/?ItemID=AQMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAADyq%2FMNm8G7EaKJ8t%2FCq1pfwcAheq70UOCFEa4O%2F6sy3ZAswAAAgEMAAAAheq70UOCFEa4O%2F6sy3ZAswAAAXoTbwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "extension": "",
+      "content_hash": "88828f4f3a4f820a59c3443da1bb6fe831086e245c7eeb5871d5f3831225c0b3",
+      "source_created_at": "2026-06-01T02:13:46Z",
+      "source_modified_at": "2026-06-01T02:13:46Z",
+      "document_date": "2026-06-01",
+      "date_basis": "created",
+      "date_evidence": "2026-06-01T02:13:46Z",
+      "date_confidence": "medium",
+      "date_candidates": [
+        {
+          "date": "2026-06-01",
+          "basis": "created",
+          "evidence": "2026-06-01T02:13:46Z",
+          "confidence": "medium",
+          "score": 10
+        }
+      ],
+      "review_required": false
+    }
+  ]
+}

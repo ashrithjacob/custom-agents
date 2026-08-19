@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 
 const scriptDir = dirname(fileURLToPath(import.meta.url));
 const repoRoot = resolve(scriptDir, "..");
-const codingAgentDir = join(repoRoot, "packages/coding-agent");
+const codingAgentDir = join(repoRoot, "agents/coding");
 const outputDir = join(codingAgentDir, "install-lock");
 const rootLockfilePath = join(repoRoot, "package-lock.json");
 const outputPackageJsonPath = join(outputDir, "package.json");
@@ -410,18 +410,18 @@ try {
 
 	if (checkOnly) {
 		if (!existsSync(outputPackageJsonPath) || !existsSync(outputLockfilePath)) {
-			console.error("packages/coding-agent/install-lock is missing generated files.");
+			console.error("agents/coding/install-lock is missing generated files.");
 			console.error("Run: npm run install-lock:coding-agent");
 			process.exit(1);
 		}
 		const currentPackageJson = readFileSync(outputPackageJsonPath, "utf8");
 		const currentLockfile = readFileSync(outputLockfilePath, "utf8");
 		if (currentPackageJson !== packageJsonContent || currentLockfile !== lockfileContent) {
-			console.error("packages/coding-agent/install-lock is out of date.");
+			console.error("agents/coding/install-lock is out of date.");
 			console.error("Run: npm run install-lock:coding-agent");
 			process.exit(1);
 		}
-		console.log("packages/coding-agent/install-lock is up to date.");
+		console.log("agents/coding/install-lock is up to date.");
 	} else {
 		mkdirSync(outputDir, { recursive: true });
 		writeFileSync(outputPackageJsonPath, packageJsonContent);
@@ -430,7 +430,7 @@ try {
 		const platformPackageCount = Object.values(installLock.packages).filter((entry) => entry.os || entry.cpu || entry.libc)
 			.length;
 		console.log(
-			`Wrote packages/coding-agent/install-lock/package.json and package-lock.json (${packageCount} packages, ${platformPackageCount} platform-specific).`,
+			`Wrote agents/coding/install-lock/package.json and package-lock.json (${packageCount} packages, ${platformPackageCount} platform-specific).`,
 		);
 	}
 } catch (error) {

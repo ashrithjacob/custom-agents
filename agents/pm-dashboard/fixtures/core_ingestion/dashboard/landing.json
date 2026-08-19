@@ -1,0 +1,160 @@
+{
+  "title": "Programme Overview",
+  "subtitle": "Adaptive project intelligence grounded in 185 source documents.",
+  "health_summary": "0 on track - 2 at risk",
+  "projects": [
+    {
+      "project_id": "netsuite",
+      "category": "Enterprise Applications",
+      "name": "NetSuite ERP Implementation",
+      "subtitle": "PS Global implementation service",
+      "health_status": "red",
+      "health_label": "Red - Critical",
+      "summary": "Second drawdown of Project Financing (2차 Project Financing) completed on 2026-01-14, drawing KRW 28,000,000,000 across Tranche 2 lenders (IBK, KDB, DB Insurance, Hyundai, KB, Kookmin, IBK Capital, ING, Credit Agricole).",
+      "budget_spent": "¥142,519,050 (Tax Included)",
+      "budget_allocated": "KRW 800,000,000,000 total loan commitment (Tranche 1: 440B, Tranche 2: 160B, Tranche 3: 200B)",
+      "progress_percentage": 37.0,
+      "progress_update": "Second drawdown of Project Financing (2차 Project Financing) completed on 2026-01-14, drawing KRW 28,000,000,000 across Tranche 2 lenders (IBK, KDB, DB Insurance, Hyundai, KB, Kookmin, IBK Capital, ING, Credit Agricole).",
+      "next_steps": [
+        {
+          "rank": 1,
+          "title": "Resolve pending commercial approvals blocking Revenue Recognition License Bundle, Custom Budget Solution, Custom Dunning Engine, OneStream integration recipe",
+          "urgency": "critical"
+        },
+        {
+          "rank": 2,
+          "title": "Align with finance on integration cutoff dates for Perk, Raidu, Limbo",
+          "urgency": "high"
+        },
+        {
+          "rank": 3,
+          "title": "Check with APC and provide payment status update to Kenneth by Monday",
+          "urgency": "high"
+        },
+        {
+          "rank": 4,
+          "title": "Client team to confirm PO year-crossing auto-splitting logic vs. two separate POs, and provide activity/budget hierarchy list",
+          "urgency": "high"
+        },
+        {
+          "rank": 5,
+          "title": "Client to align and confirm security and user permission next steps (role access matrix, implementation timeline) across 8 operating countries",
+          "urgency": "high"
+        }
+      ],
+      "fires": [
+        {
+          "rank": 1,
+          "title": "Revenue Recognition (AR) and related sub-tasks blocked pending commercial decision",
+          "urgency": "critical"
+        },
+        {
+          "rank": 2,
+          "title": "Custom budget control solution may not be delivered by December 1st deadline",
+          "urgency": "high"
+        },
+        {
+          "rank": 3,
+          "title": "Custom Budget Solution (GAP003) pending commercial approval",
+          "urgency": "high"
+        },
+        {
+          "rank": 4,
+          "title": "Custom Invoicing and Salesforce Integration development timeline is a key schedule risk",
+          "urgency": "high"
+        },
+        {
+          "rank": 5,
+          "title": "Custom Invoicing Engine Ph1 blocked pending GoKarya CRM vendor (SFDC Ph2 data structure dependency)",
+          "urgency": "high"
+        }
+      ],
+      "next_milestone": "2nd Drawdown (2차인출)",
+      "milestone_date": "2026-01-14",
+      "latest_source": "Purchase Order Sample.pdf",
+      "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/Shared%20Documents/Enterprise%20Apps/Next-gen%20Apps/08.%20Shared/PS%20Global/02.%20Business%20Requirements/Day%201%20-%20Vendor%20Master%20%26%20Core%20Accounts%20Payable%20(Part%201)/Requested%20Information/Purchase%20Order%20Sample.pdf"
+    },
+    {
+      "project_id": "salesforce",
+      "category": "Enterprise Applications",
+      "name": "Salesforce CRM & Quote-to-Order Implementation",
+      "subtitle": "GoKarya Salesforce implementation",
+      "health_status": "red",
+      "health_label": "Red - Critical",
+      "summary": "Old Product to New Product Mapping v02 workbook tracks mapping of legacy BOSS products to new Salesforce/Odoo product catalog (BP01-BP40) as part of the GoKarya Target State Architecture and Operating Model effort. Version 2.2 added new attributes (Redundancy to Power Circuit base product, Z-side Operation Site to Cross Link base product) as of 2026-03-12.",
+      "budget_spent": null,
+      "budget_allocated": null,
+      "progress_percentage": 74.7,
+      "progress_update": "Old Product to New Product Mapping v02 workbook tracks mapping of legacy BOSS products to new Salesforce/Odoo product catalog (BP01-BP40) as part of the GoKarya Target State Architecture and Operating Model effort. Version 2.2 added new attributes (Redundancy to Power Circuit base product, Z-side Operation Site to Cross Link base product) as of 2026-03-12.",
+      "next_steps": [
+        {
+          "rank": 1,
+          "title": "Decide whether new base products (Hypercore, rPDU, Cage Build, PDF/RPP, Busway, Structured Cabling & Containment, Liquid Cooling, Aisle Containment) are sellable in Phase 1 requiring Odoo service record and Finance GL income code before migration build",
+          "urgency": "critical"
+        },
+        {
+          "rank": 2,
+          "title": "Make Odoo_Sub_Line_ID__c an External ID + Unique field, or create Migration_Source_Id__c for upsert capability",
+          "urgency": "critical"
+        },
+        {
+          "rank": 3,
+          "title": "Resolve integration question: how will Odoo resolve new SF BP ProductCode vs old BOSS Internal Ref codes for IP-2 payload",
+          "urgency": "critical"
+        },
+        {
+          "rank": 4,
+          "title": "Resolve remaining 15 Go-live Blockers",
+          "urgency": "critical"
+        },
+        {
+          "rank": 5,
+          "title": "Resolve remaining Go-live blocker items (12 still open/in-progress)",
+          "urgency": "critical"
+        }
+      ],
+      "fires": [
+        {
+          "rank": 1,
+          "title": "15 Go-live Blockers remain unresolved as of 6/9/26",
+          "urgency": "critical"
+        },
+        {
+          "rank": 2,
+          "title": "8 blocker-severity issues open across New Order, Change Order, and Ramp Order modules",
+          "urgency": "critical"
+        },
+        {
+          "rank": 3,
+          "title": "Change Orders still non-functional",
+          "urgency": "critical"
+        },
+        {
+          "rank": 4,
+          "title": "Credit limit / SBI approval not working, blocking legal binding quotes",
+          "urgency": "critical"
+        },
+        {
+          "rank": 5,
+          "title": "CurrencyFromCountry flow overrode currency on ~2,010 Opportunities during import",
+          "urgency": "critical"
+        }
+      ],
+      "next_milestone": "Version 2.2 update with new product attributes",
+      "milestone_date": "2026-03-12",
+      "latest_source": "Contacts_01Jul.xlsx",
+      "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B22B1BB74-15FA-4E15-88CD-B0B7802B3F14%7D&file=Contacts_01Jul.xlsx&action=default&mobileredirect=true"
+    }
+  ],
+  "schema_version": "core-agent-dashboard-v1",
+  "generated_at": "2026-08-02T21:49:48.689409+00:00",
+  "model": "databricks-claude-sonnet-5",
+  "prompt_version": "latest-backward-agent-v1",
+  "source_dated_files": "/home/ash/github/digital-edge/data/core_ingestion/dated_files.json",
+  "project_count": 2,
+  "evidence_file_count": 185,
+  "critical_high_priority_count": 20,
+  "nearest_milestone_date": "2026-01-14",
+  "nearest_milestone_name": "2nd Drawdown (2차인출)",
+  "nearest_milestone_project": "NetSuite ERP Implementation"
+}

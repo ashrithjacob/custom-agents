@@ -1,0 +1,176 @@
+{
+  "project_id": "salesforce",
+  "category": "Enterprise Applications",
+  "name": "Salesforce CRM & Quote-to-Order Implementation",
+  "subtitle": "GoKarya Salesforce implementation",
+  "cutoff_date": "2026-02-04",
+  "budget_spent": null,
+  "budget_allocated": "$26,325.00 (Total Cost - budgetary quote for Docusign-Salesforce Licence, 12-Month Contract, based on 50 users and 5,000 transactions: $22,500.00 platform cost + $3,825.00 Silver Success Support at 17%)",
+  "budget_evidence": {
+    "source_file": "Email: FW: [EXTERNAL] RE: DocuSign–Salesforce Integration: New Use Case & Budgetary Quote.",
+    "source_path": "Outlook/email_2026-06-02_FW- -EXTERNAL- RE- DocuSign-Salesforce Integration- New Use Case - Bud_5a6ccc4a9aa1.md",
+    "source_url": "https://outlook.office365.com/owa/?ItemID=AQMkADBiNjE0Y2RhLTQ3M2QtNDdkNS1hZDM5LWI4MTgzY2QwZGMwYwBGAAADyq%2FMNm8G7EaKJ8t%2FCq1pfwcAheq70UOCFEa4O%2F6sy3ZAswAAAgEMAAAAheq70UOCFEa4O%2F6sy3ZAswAAAXoThAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+    "document_date": "2026-06-02",
+    "evidence": "Digital Edge | Docusign for SFDC - 12-Month Contract: Docusign Platform for SFDC (User Based) 50 users x $450.00 = $22,500.00; Silver Success Support 17% = $3,825.00; Total Cost $26,325.00",
+    "confidence": "high"
+  },
+  "progress_update": "UAT feature completeness tracking shows 13 issues logged across CRM, New Order, Change Order, Ramp Order, Termination, and Inventory Management modules, including 8 blockers, 4 medium, and 1 minor severity issue.",
+  "progress_percentage": 33.2,
+  "progress_evidence": {
+    "source_file": "Salesforce Feature Completeness (Internal).xlsx",
+    "source_path": "Enterprise Apps/Next-gen Apps/08. Shared/GoKarya/12. UAT/June 2026/Salesforce Feature Completeness (Internal).xlsx",
+    "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7BA0FD0992-F5B9-470B-99FD-ACEF0987B2FA%7D&file=Salesforce%20Feature%20Completeness%20(Internal).xlsx&action=default&mobileredirect=true",
+    "document_date": "2026-06-01",
+    "evidence": "Summary table: Total row shows Blocker 8, Medium 4, Minor 1, Total Issues 13; Total Issues by type: Bugs 4, UI 3, Missing Feature 7, Total 14",
+    "confidence": "high"
+  },
+  "next_steps": [
+    {
+      "rank": 1,
+      "title": "Address remaining Go-live Blockers (15 open, unchanged since 6/5)",
+      "urgency": "critical"
+    },
+    {
+      "rank": 2,
+      "title": "Complete Category C (Eye-Icon Reservation Flow) testing as it is CRITICAL - any failure fails the round regardless of other scores",
+      "urgency": "critical"
+    },
+    {
+      "rank": 3,
+      "title": "Resolve open critical Go-Live Blockers (e.g., BAN account/subsidiary validation 'super blocker', BAN currency mismatch errors, RDD validation error post-approval)",
+      "urgency": "critical"
+    },
+    {
+      "rank": 4,
+      "title": "Address missing pricebook data for Malaysia/Indonesia/Philippines/China markets",
+      "urgency": "high"
+    },
+    {
+      "rank": 5,
+      "title": "Address unresolved Finance/Approvals and Integration (Odoo sync) issues",
+      "urgency": "high"
+    }
+  ],
+  "fires": [
+    {
+      "rank": 1,
+      "title": "$264K quotation fails to trigger required Credit Approval",
+      "urgency": "critical"
+    },
+    {
+      "rank": 2,
+      "title": "15 Go-live blockers remain unresolved across three consecutive snapshots (6/5, 6/8, 6/9)",
+      "urgency": "critical"
+    },
+    {
+      "rank": 3,
+      "title": "8 blocker-severity issues open across New Order, Change Order, and Ramp Order modules",
+      "urgency": "critical"
+    },
+    {
+      "rank": 4,
+      "title": "Access/Permissions blockers: users unable to see Home Page, restricted country visibility, unable to access accounts",
+      "urgency": "critical"
+    },
+    {
+      "rank": 5,
+      "title": "Blocker-level bug FB-737 flagged by tester",
+      "urgency": "critical"
+    }
+  ],
+  "miscellaneous": [
+    "Contacts data export for Salesforce migration",
+    "Contact_Role__c mapping logic from Odoo fields to SF Contact roles",
+    "LastName field holds full Odoo name with no first/last split performed",
+    "AccountId resolved via matching Related Company/ID (Odoo partner ID) to imported Account",
+    "Migration governance: bypasses off, validation rules active, most flows active",
+    "Source file was Contacts_01Jul.xlsx feeding this import",
+    "Contact data migration export",
+    "Data migration source and mapping details"
+  ],
+  "next_milestone": "UAT - June 2026",
+  "milestone_date": "2026-06-01",
+  "latest_source": "Contacts_29_Jul_Full.xlsx",
+  "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7BA145B488-F9EE-4770-AD13-3076A63B5F14%7D&file=Contacts_29_Jul_Full.xlsx&action=default&mobileredirect=true",
+  "read_files": [
+    "Contacts_29_Jul_Full.xlsx",
+    "7. Contact Import.xlsx",
+    "Contacts_01Jul.xlsx",
+    "4. Contact Import.xlsx",
+    "Quote_Lines_03_Aug_v2.xlsx",
+    "DE Admin Training 1 - Basics.pdf",
+    "DE IT Support Training Plan.xlsx",
+    "IB_Asset_30_Jul.xlsx",
+    "Opportunities_30_Jul.xlsx",
+    "Order_Lines_30_Jul.xlsx",
+    "Orders_30_Jul.xlsx",
+    "Quotes_30_Jul.xlsx",
+    "T&C_Translations_30_Jul.xlsx",
+    "BAN_29_Jul_Full.xlsx",
+    "1. Site Import.xlsx",
+    "2. Subsidiary Import.xlsx",
+    "3. Floor Import.xlsx",
+    "4. Data Hall Import.xlsx",
+    "8. BAN Import.xlsx",
+    "Order_owner_mapping.xlsx",
+    "Special_Notes_Quote_Update.xlsx",
+    "Subsidiaries_HKSG.xlsx",
+    "Product_Translations_29_Jul.xlsx",
+    "SFDC Phase 1 - UAT Feedback Migration to Jira_20260727.xlsx",
+    "Canon TimeSheet.xlsx",
+    "Tests Daily Summary.xlsx",
+    "Adrian S TimeSheet.xlsx",
+    "8 - DE Asset Import.xlsx",
+    "Attribute_Combination_Export_15Jul.xlsx",
+    "Pricelist_Export_15Jul.xlsx",
+    "Product_Export_15Jul_v2.xlsx",
+    "SFDC Phase 1 - Go-Live User List.xlsx",
+    "1 - DE Account Import.xlsx",
+    "DE Salesforce July UAT.xlsx",
+    "Translations for Label & Special Instructions (DE).xlsx",
+    "SFDC Phase 1 - July UAT Acceptance Tracking.xlsx",
+    "Billing_Account_Number_01Jul.xlsx",
+    "Hall_prod.xlsx",
+    "IB_Asset_1Jul.xlsx",
+    "1. Subsidiary Import.xlsx",
+    "10. Quote Line Import.xlsx",
+    "11. Asset Import.xlsx",
+    "2. Sites Import.xlsx",
+    "5. BAN Import.xlsx",
+    "6. Opportunity Import.xlsx",
+    "8. Order Line Import.xlsx",
+    "9. Quote Import.xlsx",
+    "Data Migration Support and Analysis.xlsx",
+    "Opportunity_01Jul_v2.xlsx",
+    "Quote_Lines_01Julv2.xlsx",
+    "Quotes_01Jul_v2.xlsx",
+    "Sales_Order_Line_01Jul.xlsx",
+    "BAN_Export.xlsx",
+    "Customers_Export.xlsx",
+    "EndCustomers_Export.xlsx",
+    "Sites_01Jul.xlsx",
+    "Subscription_Line_01Jul.xlsx",
+    "Subsidiary_01Jul.xlsx",
+    "floors_prod.xlsx",
+    "Product_Translations.xlsx",
+    "Finance Demo Data for UAT.xlsx",
+    "Full Copy Data Load Analysis 2.xlsx",
+    "SFDC Phase 1 UAT - Testing and Issues Reporting Requirements to Excelroot.xlsx",
+    "Digital Edge Access Control Assessment 2026-06-18.xlsx",
+    "2 - DE Opportunity Import.xlsx",
+    "3 - DE Quote Import.xlsx",
+    "SFDC Phase Data Migration Plan.xlsx",
+    "Salesforce Sharing Requirement 1.xlsx",
+    "SFDC UAT Counts v2 - 6-9-26.xls",
+    "SFDC UAT Counts v2 - 6-4-26.xls",
+    "Invoice_Frequency_Export.xlsx",
+    "5 - DE Inventory Import.xlsx",
+    "Email: FW: [EXTERNAL] RE: DocuSign–Salesforce Integration: New Use Case & Budgetary Quote.",
+    "Finance_Mail_Group.xlsx",
+    "SFDC Phase 1 Super Users UAT - Daily Stand-Up.xlsx",
+    "SFDC Phase 1 Super Users UAT - Feedback Tracker.xlsx",
+    "Salesforce Feature Completeness (Internal).xlsx"
+  ],
+  "stop_reason": null,
+  "complete": false
+}

@@ -1,0 +1,23 @@
+{
+	"name": "@ash/agent-pm-dashboard",
+	"version": "0.0.1",
+	"private": true,
+	"description": "Weekly enterprise programme dashboard: corpus -> grounded JSON -> HTML",
+	"type": "module",
+	"main": "./dist/index.js",
+	"scripts": {
+		"clean": "shx rm -rf dist",
+		"build": "tsgo -p tsconfig.build.json",
+		"test": "vitest --run"
+	},
+	"license": "MIT",
+	"engines": { "node": ">=22.19.0" },
+	"dependencies": {
+		"@ash/core-agent": "^0.84.2",
+		"@ash/core-ai": "^0.84.2"
+	},
+	"devDependencies": {
+		"@types/node": "24.12.4",
+		"vitest": "4.1.9"
+	}
+}

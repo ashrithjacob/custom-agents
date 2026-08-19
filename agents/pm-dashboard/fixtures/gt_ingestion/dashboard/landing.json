@@ -1,0 +1,73 @@
+{
+  "title": "Next Gen Apps Programme Overview",
+  "subtitle": "Enterprise Applications Modernisation Dashboard",
+  "health_summary": "Two programmes in flight: Salesforce Phase 1 UAT accepted and go-live scheduled 3 August; NetSuite implementation in progress with budget pressures and delivery dependencies on Custom Invoicing Engine timeline.",
+  "programmes": [
+    {
+      "project_id": "salesforce",
+      "category": "CRM",
+      "name": "Salesforce Phase 1",
+      "subtitle": "CRM, Quote & Order Go-Live",
+      "health_status": "green",
+      "health_label": "On Track",
+      "summary": "Salesforce Phase 1 (CRM, Quote-to-Order) UAT accepted by all business units on 15 July. Go-live scheduled for 3 August with comprehensive deployment and training plan. All integration points ready or in progress; end-user training scheduled 3–6 August.",
+      "progress_percentage": 95.0,
+      "next_priorities": [
+        {
+          "rank": 1,
+          "title": "Execute go-live deployment 17–21 July and production smoke test 1 August",
+          "urgency": "critical"
+        },
+        {
+          "rank": 2,
+          "title": "Complete end-user training and knowledge transfer 3–6 August",
+          "urgency": "high"
+        }
+      ],
+      "budget_used_label": "$510,840",
+      "budget_total_label": "$503,500",
+      "next_milestone": "Go-Live",
+      "milestone_date": "2026-08-03",
+      "latest_source": "Next Gen Apps Project Status - 2026-07-24.pptx",
+      "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true"
+    },
+    {
+      "project_id": "netsuite",
+      "category": "ERP",
+      "name": "NetSuite Finance & Order-to-Bill",
+      "subtitle": "Phase 2A & 2B Implementation",
+      "health_status": "amber",
+      "health_label": "At Risk",
+      "summary": "NetSuite implementation progressing with 16 BRDs defined; solution build 21% configured by PSGC. License budget exceeded at 105% utilisation; implementation budget at 80%. Critical dependency on Custom Invoicing Engine timeline to meet 1 December go-live. Multiple BRDs not yet started; verification backlog significant.",
+      "progress_percentage": 28.0,
+      "next_priorities": [
+        {
+          "rank": 1,
+          "title": "Confirm Custom Invoicing Engine timeline with PSGC and GoKarya to validate 1 December go-live feasibility",
+          "urgency": "critical"
+        },
+        {
+          "rank": 2,
+          "title": "Accelerate solution build configuration and complete internal QA by 24 August",
+          "urgency": "high"
+        }
+      ],
+      "budget_used_label": "$1,588,057",
+      "budget_total_label": "$1,973,500",
+      "next_milestone": "Internal QA and Testing",
+      "milestone_date": "2026-08-24",
+      "latest_source": "Next Gen Apps Project Status - 2026-07-24.pptx",
+      "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true"
+    }
+  ],
+  "schema_version": "gt-dashboard-v1",
+  "generated_at": "2026-08-03T15:27:33.627707+00:00",
+  "model": "",
+  "prompt_version": "gt-dashboard-landing-v1",
+  "project_count": 2,
+  "source_document_count": 2,
+  "critical_high_priority_count": 4,
+  "nearest_milestone_date": "2026-08-03",
+  "nearest_milestone_name": "Go-Live",
+  "nearest_milestone_project": "Salesforce Phase 1"
+}

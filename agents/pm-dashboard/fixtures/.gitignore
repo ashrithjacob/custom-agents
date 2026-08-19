@@ -1,0 +1,10 @@
+# The source corpus is 2.5 GB of binaries and converted markdown — kept local, not versioned.
+# What IS versioned: the ground-truth projections, the produced dashboards, and the indexes,
+# because the eval is meaningless if its fixtures drift from the prompts that score against them.
+*/cache/
+core_ingestion/markdown/
+core_ingestion/markdown_clean/
+
+# Exception: the GT source decks are small (~72K) and ARE the ground truth. Keep them.
+!gt_ingestion/markdown/
+!gt_ingestion/markdown_clean/

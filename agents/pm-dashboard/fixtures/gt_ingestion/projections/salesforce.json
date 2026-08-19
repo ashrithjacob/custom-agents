@@ -1,0 +1,439 @@
+{
+  "project": {
+    "id": "salesforce",
+    "name": "Salesforce",
+    "category": "Enterprise Applications",
+    "subtitle": "CRM, Quote & Order Implementation (Phase 1)",
+    "lead": "William Dew"
+  },
+  "health": {
+    "status": "amber",
+    "label": "At Risk",
+    "summary": "Phase 1 go-live scheduled for 3 August 2026 is on track with UAT acceptance completed and all business units signed off. However, Phase 2 resource risks and Phase 1 delivery gaps (poor documentation, heavy customization, insufficient QA) pose risks to long-term stability. Budget overruns on Salesforce licenses (114%) and implementation (101% for GoKarya) indicate cost control challenges.",
+    "confidence": "high",
+    "basis": "explicit",
+    "sources": [
+      {
+        "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+        "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+        "deck_date": "2026-07-24",
+        "last_modified": "2026-07-23T01:33:20Z",
+        "section_hint": null,
+        "evidence": null
+      }
+    ]
+  },
+  "progress": {
+    "percentage": 85.0,
+    "label": "In Progress",
+    "summary": "Phase 1 CRM and Quote-to-Order implementation is in final stages. UAT completed and accepted by all business units (15 July). Go-live preparation and training scheduled for 23-28 July. Data migration planned for 29-31 July with verification on 1 August. End-user training 3-6 August. Phase 1 go-live milestone set for 3 August 2026.",
+    "method": "explicit",
+    "confidence": "high",
+    "sources": [
+      {
+        "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+        "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+        "deck_date": "2026-07-24",
+        "last_modified": "2026-07-23T01:33:20Z",
+        "section_hint": null,
+        "evidence": null
+      }
+    ]
+  },
+  "next_milestone": {
+    "name": "Salesforce Phase 1 Go-Live",
+    "date": "2026-08-03",
+    "status": "on_track",
+    "summary": "Production deployment of Salesforce CRM and Quote-to-Order functionality. Go/No-Go decision scheduled for 1 August (Saturday) following smoke testing. End-user training 3-6 August. All UAT acceptance criteria met; business units and sponsor (William Dew) approved to proceed.",
+    "confidence": "high",
+    "basis": "explicit",
+    "sources": [
+      {
+        "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+        "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+        "deck_date": "2026-07-24",
+        "last_modified": "2026-07-23T01:33:20Z",
+        "section_hint": null,
+        "evidence": null
+      }
+    ]
+  },
+  "next_priorities": [
+    {
+      "rank": 1,
+      "title": "Complete Phase 1 Go-Live on 3 August 2026",
+      "action": "Execute deployment, data migration, and verification activities per detailed timeline (17 Jul - 2 Aug); conduct smoke testing on 1 August to confirm Go/No-Go decision",
+      "reason": "Critical milestone with all UAT acceptance completed and business units ready; any delay impacts revenue operations",
+      "expected_outcome": null,
+      "urgency": "critical",
+      "owner": "GoKarya, Digital Edge IT",
+      "due_date": "2026-08-03",
+      "basis": "explicit_action",
+      "confidence": "high",
+      "sources": [
+        {
+          "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+          "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+          "deck_date": "2026-07-24",
+          "last_modified": "2026-07-23T01:33:20Z",
+          "section_hint": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Finalize OneStream Integration SoW with Spaulding Ridge",
+      "action": "Complete SoW review and sign-off for OneStream integration as part of Phase 2 planning",
+      "reason": "Listed as key implementation activity for next 2 weeks; required to unblock Phase 2 planning",
+      "expected_outcome": null,
+      "urgency": "high",
+      "owner": "<UNKNOWN>",
+      "due_date": null,
+      "basis": "explicit_action",
+      "confidence": "high",
+      "sources": [
+        {
+          "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+          "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+          "deck_date": "2026-07-24",
+          "last_modified": "2026-07-23T01:33:20Z",
+          "section_hint": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Address Phase 1 Delivery Gaps to Ensure Phase 2 Success",
+      "action": "GoKarya to dedicate sprints to requirements discovery, documentation, design review, internal QA, and SFDC architecture review; implement SFDC Signature Success architect review process",
+      "reason": "Five critical gaps identified that could jeopardize Phase 2 stability: insufficient discovery, poor documentation, no early feedback, inadequate QA, and excessive customization",
+      "expected_outcome": null,
+      "urgency": "high",
+      "owner": "GoKarya",
+      "due_date": null,
+      "basis": "explicit_action",
+      "confidence": "high",
+      "sources": [
+        {
+          "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+          "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+          "deck_date": "2026-07-24",
+          "last_modified": "2026-07-23T01:33:20Z",
+          "section_hint": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Resolve Phase 2 Resource Constraints",
+      "action": "Engage external specialists (Applikon) to develop high-level Phase 2 design; do not reallocate Phase 1 resources until Phase 1 stability confirmed",
+      "reason": "Current team fully committed to Phase 1; premature reallocation would jeopardize Phase 1 go-live and Phase 1 stability not yet confirmed",
+      "expected_outcome": null,
+      "urgency": "high",
+      "owner": "Digital Edge IT",
+      "due_date": null,
+      "basis": "explicit_action",
+      "confidence": "high",
+      "sources": [
+        {
+          "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+          "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+          "deck_date": "2026-07-24",
+          "last_modified": "2026-07-23T01:33:20Z",
+          "section_hint": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Finalize Case Management Implementation SoW with Applikon",
+      "action": "Complete SoW review and sign-off for Case Management implementation; mobilize Applikon resources",
+      "reason": "BSA team stretched with competing commitments (Phase 1 support, Odoo support); external support required to close resourcing gap for Phase 2 Case Management",
+      "expected_outcome": null,
+      "urgency": "high",
+      "owner": "Digital Edge IT",
+      "due_date": "2026-07-24",
+      "basis": "explicit_action",
+      "confidence": "high",
+      "sources": [
+        {
+          "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+          "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+          "deck_date": "2026-07-24",
+          "last_modified": "2026-07-23T01:33:20Z",
+          "section_hint": null,
+          "evidence": null
+        }
+      ]
+    }
+  ],
+  "latest_update": {
+    "summary": "Phase 1 CRM and Quote-to-Order implementation is in final stages with UAT completed and all business units signed off (15 July). Go-live scheduled for 3 August 2026 with detailed deployment timeline from 17 July through 6 August. Budget overruns noted: Salesforce licenses at 114% of budget ($357K committed vs $314K approved), implementation at 101% for GoKarya ($511K vs $504K). Phase 2 planning underway with architecture bridge assessment and Case Management SoW finalization. Key risks include Phase 1 delivery gaps (documentation, customization, QA) and Phase 2 resource constraints.",
+    "deck_name": "Next Gen Apps Project Status - 2026-07-24.pptx",
+    "deck_date": "2026-07-24",
+    "last_modified": "2026-07-23T01:33:20Z",
+    "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+    "ingested_at": null
+  },
+  "budget": {
+    "currency": "USD",
+    "approved": 2943106.0,
+    "spent": null,
+    "committed": 2606948.0,
+    "remaining": null,
+    "utilisation_percentage": null,
+    "forecast_at_completion": null,
+    "status": "over_budget",
+    "summary": "Total 2026 budget (Licenses + Implementation) is $2,943,106. Total committed is $2,606,948, representing 89% utilization. However, individual line items show overruns: Salesforce licenses 114% over budget ($357K vs $314K), Workato licenses 164% over budget ($49K vs $30K), GoKarya implementation 101% over budget ($511K vs $504K), and Workato implementation 126% over budget ($95K vs $75K). Outstanding cost items include $21K for Case Management implementation. Overall project is within total budget but with significant line-item overruns requiring reallocation.",
+    "confidence": "high",
+    "basis": "explicit",
+    "sources": [
+      {
+        "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+        "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+        "deck_date": "2026-07-24",
+        "last_modified": "2026-07-23T01:33:20Z",
+        "section_hint": null,
+        "evidence": null
+      }
+    ]
+  },
+  "dynamic_sections": [
+    {
+      "id": "ground_truth_status",
+      "title": "Ground Truth Status",
+      "priority": 10,
+      "summary": "Status items extracted from the manual Project Status deck.",
+      "sources": [
+        {
+          "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+          "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+          "deck_date": "2026-07-24",
+          "last_modified": "2026-07-23T01:33:20Z",
+          "section_hint": null,
+          "evidence": null
+        }
+      ],
+      "type": "status_list",
+      "data": {
+        "items": [
+          {
+            "label": "UAT Review and Acceptance",
+            "status": "complete",
+            "detail": "All business units (Sales Ops, Finance, Product & SE, Operations, IT, CEO Office, GoKarya) participated in UAT review on 15 July. All BUs confirmed UAT results are satisfactory and meet agreed acceptance criteria. Finance and Product noted minor, non-blocking issues to be addressed post-implementation.",
+            "owner": "William Dew (Sponsor)",
+            "date": "2026-07-15",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "label": "Phase 1 Go-Live Preparation",
+            "status": "in_progress",
+            "detail": "Deployment & Verification (17-21 Jul), Preparation & Training (23-28 Jul), Data Migration (29-31 Jul), Verification Day (1 Aug), Buffer Day (2 Aug), End-User Training (3-6 Aug). Go/No-Go decision scheduled for 1 August following smoke testing.",
+            "owner": "GoKarya, Digital Edge IT",
+            "date": "2026-08-03",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "label": "Odoo-Salesforce Integration",
+            "status": "in_progress",
+            "detail": "9 integration points total: 7 in progress (non-critical), 2 ready for UAT. IP-5 (Invoice Sync) and IP-6 (Cross-Connect Event) are non-critical for go-live. All critical integration points (New & Renewal Orders, Asset Sync, Space Locking, Change Orders, Account/Partner Sync, BAN Sync, Asset Fetch) ready for UAT.",
+            "owner": "<UNKNOWN>",
+            "date": null,
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "label": "Phase 2 Architecture Bridge Assessment",
+            "status": "in_progress",
+            "detail": "Applikon (independent 3rd party) engaged to evaluate feasibility of bridging customized Phase 1 SalesCloud to standard Revenue Cloud. GoKarya advised they can technically bridge Phase 1 to Phase 2 while maintaining timeline. Next steps: understand GoKarya's bridging plan in detail and obtain independent review by Applikon and SFDC Signature Success.",
+            "owner": "<UNKNOWN>",
+            "date": null,
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "label": "Case Management Implementation SoW",
+            "status": "in_progress",
+            "detail": "Finalizing review of SoW provided by Applikon for Case Management implementation. BSA team stretched with competing commitments (Phase 1 support, Odoo support). External support being contracted; DE IT recruiting temporary external resources. Target SoW sign-off: 24 July.",
+            "owner": "Digital Edge IT",
+            "date": "2026-07-24",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ground_truth_risks",
+      "title": "Ground Truth Risks",
+      "priority": 20,
+      "summary": "Risks extracted from the manual Project Status deck.",
+      "sources": [
+        {
+          "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+          "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+          "deck_date": "2026-07-24",
+          "last_modified": "2026-07-23T01:33:20Z",
+          "section_hint": null,
+          "evidence": null
+        }
+      ],
+      "type": "risk_matrix",
+      "data": {
+        "items": [
+          {
+            "risk": "Phase 1 delivery gaps jeopardize Phase 2 success",
+            "impact": "high",
+            "likelihood": "high",
+            "mitigation": "GoKarya to dedicate minimum one sprint each to requirements discovery, documentation, design review, and internal QA. SFDC Signature Success architect to review and approve GoKarya's design and per-sprint features.",
+            "owner": "GoKarya",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "risk": "Phase 2 resource constraints due to Phase 1 team fully committed",
+            "impact": "high",
+            "likelihood": "high",
+            "mitigation": "Engage external specialists (Applikon) to develop high-level Phase 2 design. Do not reallocate Phase 1 resources until Phase 1 stability confirmed.",
+            "owner": "Digital Edge IT",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "risk": "Case Management implementation resourcing gap - BSA team stretched",
+            "impact": "high",
+            "likelihood": "medium",
+            "mitigation": "Engaging Applikon for external support; DE IT recruiting temporary external resources to close gap. SoW review and sign-off in progress.",
+            "owner": "Digital Edge IT",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "risk": "Budget overruns on Salesforce licenses (114%) and implementation line items",
+            "impact": "medium",
+            "likelihood": "high",
+            "mitigation": "Monitor committed costs; reallocate budget across line items if needed. Outstanding cost items ($21K Case Management) to be tracked.",
+            "owner": "<UNKNOWN>",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "risk": "Salesforce heavily customized despite 'out-of-the-box' assurance",
+            "impact": "medium",
+            "likelihood": "medium",
+            "mitigation": "SFDC Signature Success architect engaged to review and approve GoKarya's design and per-sprint features to ensure adherence to standard architecture.",
+            "owner": "GoKarya",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "schema_version": "gt-projection-v1",
+  "projection_metadata": {
+    "project_markdown_hash": "c85c85c25f82c4c4f6913fdebff45ae862b15a21d01331019db09984efe63950",
+    "project_markdown_modified_at": "2026-07-23T19:40:12.949210+00:00",
+    "project_latest_ingested_at": "2026-07-23T19:40:12.948453+00:00",
+    "projected_at": "2026-08-03T15:27:23.506513+00:00",
+    "model": "",
+    "prompt_version": "gt-one-shot-structured-v1",
+    "schema_version": "gt-projection-v1",
+    "projection_status": "fresh"
+  }
+}

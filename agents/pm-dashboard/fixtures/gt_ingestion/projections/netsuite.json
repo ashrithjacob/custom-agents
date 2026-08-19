@@ -1,0 +1,529 @@
+{
+  "project": {
+    "id": "netsuite",
+    "name": "NetSuite",
+    "category": "ERP Implementation",
+    "subtitle": "Finance & Order-to-Bill Go-live",
+    "lead": "PSGC"
+  },
+  "health": {
+    "status": "amber",
+    "label": "At Risk",
+    "summary": "Project is at risk due to multiple factors: Solution build is only 21-47% complete across core BRDs with significant discrepancies found during verification; NetSuite implementation costs are 104% over budget; Custom Invoicing Engine timeline requires urgent follow-up to meet 1 December go-live date; OneStream integration cost from Spaulding Ridge is still TBD.",
+    "confidence": "high",
+    "basis": "explicit",
+    "sources": [
+      {
+        "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+        "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+        "deck_date": "2026-07-24",
+        "last_modified": "2026-07-23T01:33:20Z",
+        "section_hint": null,
+        "evidence": null
+      }
+    ]
+  },
+  "progress": {
+    "percentage": null,
+    "label": "In Progress",
+    "summary": "Solution build is underway with 9 BRDs in progress and 7 not started. PSG configuration ranges from 0-60% complete. DE verification is minimal with only 2 BRDs in progress and 14 not started. Key milestones completed include BRD sign-off (26 Jun 2026) and data collection. Customisation, integration, and localisation are in progress. Internal QA, training, and UAT have not yet started.",
+    "method": "derived",
+    "confidence": "high",
+    "sources": [
+      {
+        "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+        "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+        "deck_date": "2026-07-24",
+        "last_modified": "2026-07-23T01:33:20Z",
+        "section_hint": null,
+        "evidence": null
+      }
+    ]
+  },
+  "next_milestone": {
+    "name": "Internal QA and Testing",
+    "date": "2026-08-24",
+    "status": "at_risk",
+    "summary": "Internal QA and Testing scheduled for 24 Aug 2026. This milestone is at risk given the current state of solution build completion and the number of discrepancies found during verification. Successful completion is critical for maintaining the 1 December go-live date.",
+    "confidence": "high",
+    "basis": "explicit",
+    "sources": [
+      {
+        "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+        "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+        "deck_date": "2026-07-24",
+        "last_modified": "2026-07-23T01:33:20Z",
+        "section_hint": null,
+        "evidence": null
+      }
+    ]
+  },
+  "next_priorities": [
+    {
+      "rank": 1,
+      "title": "Follow up with PSGC on Custom Invoicing Engine timeline",
+      "action": "Evaluate timeliness to meet 1 December live date",
+      "reason": "Custom Invoicing Engine is a confirmed solution required for go-live; timeline confirmation is critical to project success",
+      "expected_outcome": null,
+      "urgency": "critical",
+      "owner": "PSGC",
+      "due_date": "2026-08-10",
+      "basis": "explicit_action",
+      "confidence": "high",
+      "sources": [
+        {
+          "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+          "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+          "deck_date": "2026-07-24",
+          "last_modified": "2026-07-23T01:33:20Z",
+          "section_hint": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Complete NetSuite Advanced Revenue Management procurement",
+      "action": "Procure additional ARM licenses to support agreed solution build",
+      "reason": "Outstanding cost item of $6.5K for Advanced Revenue Recognition must be finalized; licensing provisioning is required to support solution build",
+      "expected_outcome": null,
+      "urgency": "high",
+      "owner": "PSGC",
+      "due_date": "2026-08-10",
+      "basis": "explicit_action",
+      "confidence": "high",
+      "sources": [
+        {
+          "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+          "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+          "deck_date": "2026-07-24",
+          "last_modified": "2026-07-23T01:33:20Z",
+          "section_hint": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Resolve NetSuite implementation budget overrun",
+      "action": "Address $34,227 overage in NetSuite (Motiv/PSGC) implementation costs and $14,738 overage in NetGain implementation",
+      "reason": "Implementation budget is 104% utilized for NetSuite and 192% for NetGain; total implementation committed is $1,588,057 against $1,973,500 budget with limited remaining balance",
+      "expected_outcome": null,
+      "urgency": "high",
+      "owner": "Finance",
+      "due_date": "2026-08-17",
+      "basis": "inferred_recommendation",
+      "confidence": "high",
+      "sources": [
+        {
+          "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+          "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+          "deck_date": "2026-07-24",
+          "last_modified": "2026-07-23T01:33:20Z",
+          "section_hint": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Finalize OneStream Integration SoW with Spaulding Ridge",
+      "action": "Obtain quotation and finalize Statement of Work for OneStream integration from Spaulding Ridge",
+      "reason": "OneStream integration cost is TBD; both PSGC and Spaulding Ridge required for end-to-end delivery; PSGC cost is $13,080 (signed) but Spaulding Ridge cost remains outstanding",
+      "expected_outcome": null,
+      "urgency": "high",
+      "owner": "PSGC",
+      "due_date": "2026-08-10",
+      "basis": "explicit_action",
+      "confidence": "high",
+      "sources": [
+        {
+          "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+          "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+          "deck_date": "2026-07-24",
+          "last_modified": "2026-07-23T01:33:20Z",
+          "section_hint": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Resolve solution build discrepancies and accelerate verification",
+      "action": "Address discrepancies found in BRD01 and BRD02 verification; accelerate DE verification for remaining 14 BRDs not yet started",
+      "reason": "DE verification has found several discrepancies from BRD in core accounting modules; only 2 BRDs in progress and 14 not started; verification must be completed before UAT",
+      "expected_outcome": null,
+      "urgency": "high",
+      "owner": "Digital Edge",
+      "due_date": "2026-08-24",
+      "basis": "inferred_recommendation",
+      "confidence": "high",
+      "sources": [
+        {
+          "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+          "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+          "deck_date": "2026-07-24",
+          "last_modified": "2026-07-23T01:33:20Z",
+          "section_hint": null,
+          "evidence": null
+        }
+      ]
+    }
+  ],
+  "latest_update": {
+    "summary": "NetSuite Finance & Order-to-Bill implementation is progressing but facing significant challenges. Solution build is underway with core BRDs (Company Structure, Accounting) at 21-47% completion and discrepancies identified during verification. Budget is under pressure with licenses 105% utilized and implementation 104% over budget for NetSuite. Custom Invoicing Engine timeline requires urgent confirmation. Go-live target remains 1 December 2026.",
+    "deck_name": "Next Gen Apps Project Status - 2026-07-24.pptx",
+    "deck_date": "2026-07-24",
+    "last_modified": "2026-07-23T01:33:20Z",
+    "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+    "ingested_at": null
+  },
+  "budget": {
+    "currency": "USD",
+    "approved": 2943106.0,
+    "spent": null,
+    "committed": 2606948.0,
+    "remaining": null,
+    "utilisation_percentage": null,
+    "forecast_at_completion": null,
+    "status": "at_risk",
+    "summary": "Total approved budget is $2,943,106 (Licenses $969,606 + Implementation $1,973,500). Total committed is $2,606,948 (Licenses $1,018,891 at 105% utilization + Implementation $1,588,057 at 80% utilization). Licenses are over budget by $49,285 with NetGain at 128% utilization. NetSuite implementation is 104% over budget ($34,227 overage) and NetGain implementation is 192% over budget ($14,738 overage). Outstanding cost items include $6.5K for Advanced Revenue Recognition and TBD for OneStream Integration from Spaulding Ridge.",
+    "confidence": "high",
+    "basis": "explicit",
+    "sources": [
+      {
+        "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+        "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+        "deck_date": "2026-07-24",
+        "last_modified": "2026-07-23T01:33:20Z",
+        "section_hint": null,
+        "evidence": null
+      }
+    ]
+  },
+  "dynamic_sections": [
+    {
+      "id": "ground_truth_status",
+      "title": "Ground Truth Status",
+      "priority": 10,
+      "summary": "Status items extracted from the manual Project Status deck.",
+      "sources": [
+        {
+          "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+          "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+          "deck_date": "2026-07-24",
+          "last_modified": "2026-07-23T01:33:20Z",
+          "section_hint": null,
+          "evidence": null
+        }
+      ],
+      "type": "status_list",
+      "data": {
+        "items": [
+          {
+            "label": "BRD01 – Company Structure & General Setup",
+            "status": "in_progress",
+            "detail": "PSG 21% complete, DE Verify 29% complete. Found several discrepancies from BRD.",
+            "owner": "PSGC",
+            "date": "2026-07-17",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "label": "BRD02 – General & Advanced Accounting",
+            "status": "in_progress",
+            "detail": "PSG 47% complete, DE Verify 26% complete. Found several discrepancies from BRD.",
+            "owner": "PSGC",
+            "date": "2026-07-17",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "label": "Solution Build – Customisation",
+            "status": "in_progress",
+            "detail": "Target completion 06 Jul 2026. 9 BRDs in progress, 7 not started.",
+            "owner": "PSGC",
+            "date": "2026-07-17",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "label": "Solution Build – Integration",
+            "status": "in_progress",
+            "detail": "Target completion 22 Jul 2026. OneStream integration approach defined with PSGC and Spaulding Ridge. PSGC cost $13,080 signed; Spaulding Ridge cost TBD.",
+            "owner": "PSGC",
+            "date": "2026-07-17",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "label": "Solution Build – Localisation",
+            "status": "in_progress",
+            "detail": "Target completion 07 Jul 2026. China and India bundles configured in PSGC demo environment. All others deployed to DE production and sandbox. Pending PSGC internal QA test.",
+            "owner": "PSGC",
+            "date": "2026-07-17",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "label": "Internal QA and Testing",
+            "status": "not_started",
+            "detail": "Target completion 24 Aug 2026. Critical milestone for maintaining go-live schedule.",
+            "owner": "PSGC",
+            "date": "2026-08-24",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "label": "Data Migration",
+            "status": "in_progress",
+            "detail": "Target completion 02 Dec 2026. Local country data migration alignment and confirmation required.",
+            "owner": "PSGC",
+            "date": "2026-12-02",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "label": "Go-Live",
+            "status": "not_started",
+            "detail": "Target 01 Dec 2026. NetSuite Finance & Order-to-Bill go-live date.",
+            "owner": "PSGC",
+            "date": "2026-12-01",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "label": "Custom Invoicing Engine",
+            "status": "at_risk",
+            "detail": "Confirmed solution with GoKarya and PSGC collaboration. Timeline requires urgent follow-up to meet 1 December live date. PSGC to send technical solution design to GoKarya for validation.",
+            "owner": "PSGC",
+            "date": "2026-08-10",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "label": "License Budget – NetGain",
+            "status": "red",
+            "detail": "NetGain licenses 128% over budget ($15,162 overage). NetLease licence signed quotation received.",
+            "owner": "Finance",
+            "date": "2026-07-24",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ground_truth_risks",
+      "title": "Ground Truth Risks",
+      "priority": 20,
+      "summary": "Risks extracted from the manual Project Status deck.",
+      "sources": [
+        {
+          "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+          "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+          "deck_date": "2026-07-24",
+          "last_modified": "2026-07-23T01:33:20Z",
+          "section_hint": null,
+          "evidence": null
+        }
+      ],
+      "type": "risk_matrix",
+      "data": {
+        "items": [
+          {
+            "risk": "Custom Invoicing Engine timeline may not support 1 December go-live date",
+            "impact": "high",
+            "likelihood": "high",
+            "mitigation": "Follow up with PSGC on Custom Invoicing Engine timeline following initial meeting with GoKarya to understand data structure and confirm feasibility",
+            "owner": "PSGC",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "risk": "Solution build discrepancies in core accounting modules (BRD01, BRD02) may require rework",
+            "impact": "high",
+            "likelihood": "high",
+            "mitigation": "DE verification has identified discrepancies; accelerate resolution and verification process before proceeding to UAT",
+            "owner": "Digital Edge",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "risk": "NetSuite implementation budget overrun ($34,227 overage) may constrain remaining project activities",
+            "impact": "medium",
+            "likelihood": "high",
+            "mitigation": "Review committed costs and identify cost optimization opportunities; escalate to Finance for budget reallocation if required",
+            "owner": "Finance",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "risk": "OneStream integration cost from Spaulding Ridge remains TBD and may exceed available budget",
+            "impact": "medium",
+            "likelihood": "medium",
+            "mitigation": "Finalize SoW with Spaulding Ridge urgently; obtain quotation to confirm total integration cost and budget impact",
+            "owner": "PSGC",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          },
+          {
+            "risk": "Aggressive timeline for Internal QA (24 Aug 2026) may be at risk given current solution build completion rates",
+            "impact": "high",
+            "likelihood": "medium",
+            "mitigation": "Accelerate solution build activities and verification process; consider parallel QA activities if feasible",
+            "owner": "PSGC",
+            "basis": "explicit",
+            "sources": [
+              {
+                "source_file": "Next Gen Apps Project Status - 2026-07-24.pptx",
+                "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B752A4982-BAB9-48DB-A676-ED3098C5A2CB%7D&file=Next%20Gen%20Apps%20Project%20Status%20-%202026-07-24.pptx&action=edit&mobileredirect=true",
+                "deck_date": "2026-07-24",
+                "last_modified": "2026-07-23T01:33:20Z",
+                "section_hint": null,
+                "evidence": null
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "schema_version": "gt-projection-v1",
+  "projection_metadata": {
+    "project_markdown_hash": "56d7f6a678ecf7808a37a76d0c99cc2e5c4580fa3fd6587aeed854321d5a1a9a",
+    "project_markdown_modified_at": "2026-07-23T19:40:12.948958+00:00",
+    "project_latest_ingested_at": "2026-07-23T19:40:12.948453+00:00",
+    "projected_at": "2026-08-03T15:26:57.725423+00:00",
+    "model": "",
+    "prompt_version": "gt-one-shot-structured-v1",
+    "schema_version": "gt-projection-v1",
+    "projection_status": "fresh"
+  }
+}

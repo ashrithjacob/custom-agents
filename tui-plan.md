@@ -688,7 +688,7 @@ Do not use only the last visible frame as the exit document.
 
 ## Interactive-mode changes
 
-File: `packages/coding-agent/src/modes/interactive/interactive-mode.ts`
+File: `agents/coding/src/modes/interactive/interactive-mode.ts`
 
 Changes should remain small.
 
@@ -824,15 +824,15 @@ Likely modified files:
 - `packages/tui/src/tui-alt-screen.ts`
 - `packages/tui/src/index.ts`
 - `packages/tui/src/keybindings.ts` only if new configurable actions are required
-- `packages/coding-agent/src/modes/interactive/interactive-mode.ts`
+- `agents/coding/src/modes/interactive/interactive-mode.ts`
 - `packages/tui/test/tui-alt-screen.test.ts`
 - new focused layout tests under `packages/tui/test/`
-- `packages/coding-agent/test/interactive-tui.test.ts`
+- `agents/coding/test/interactive-tui.test.ts`
 - `packages/tui/README.md`
-- `packages/coding-agent/docs/usage.md`
-- `packages/coding-agent/docs/keybindings.md` if keyboard behavior changes
+- `agents/coding/docs/usage.md`
+- `agents/coding/docs/keybindings.md` if keyboard behavior changes
 - `packages/tui/CHANGELOG.md`
-- `packages/coding-agent/CHANGELOG.md`
+- `agents/coding/CHANGELOG.md`
 
 Do not modify released changelog sections. Add entries under the existing `## [Unreleased]` subsections.
 
@@ -928,7 +928,7 @@ Retain and pass all existing image tests:
 
 ### Coding-agent integration tests
 
-In `packages/coding-agent/test/interactive-tui.test.ts` or a focused new test:
+In `agents/coding/test/interactive-tui.test.ts` or a focused new test:
 
 - renderer capability is exposed only for alt mode
 - main mode mounts flow composition

@@ -1,0 +1,36 @@
+{
+	"name": "@ash/tools-fs",
+	"version": "0.84.2",
+	"description": "Filesystem and shell tools (bash, read, write, edit, image) for agents built on @ash/core-agent",
+	"type": "module",
+	"main": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		}
+	},
+	"files": [
+		"dist",
+		"README.md"
+	],
+	"scripts": {
+		"clean": "shx rm -rf dist",
+		"build": "tsgo -p tsconfig.build.json",
+		"test": "vitest --run",
+		"prepublishOnly": "npm run clean && npm run build"
+	},
+	"license": "MIT",
+	"engines": {
+		"node": ">=22.19.0"
+	},
+	"dependencies": {
+		"@ash/core-agent": "^0.84.2",
+		"@ash/core-ai": "^0.84.2"
+	},
+	"devDependencies": {
+		"@types/node": "24.12.4",
+		"vitest": "4.1.9"
+	}
+}

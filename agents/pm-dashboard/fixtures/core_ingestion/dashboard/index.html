@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programme Overview</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090d16;
+      --panel: #11182a;
+      --line: #22304b;
+      --text: #f4f7fb;
+      --muted: #8ba1c7;
+      --blue: #5ea1ff;
+      --amber: #f5ae2f;
+      --red: #ff5468;
+      --green: #35c47d;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.55 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { max-width: 1440px; margin: 0 auto; padding: 28px; }
+    .topline { display: flex; justify-content: space-between; gap: 20px; color: var(--muted); font-size: 13px; }
+    h1 { margin: 2px 0 0; font-size: 30px; line-height: 1.15; }
+    .subhead, .hint, .muted { color: var(--muted); }
+    .metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 28px 0 26px; }
+    .metric, .programme { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+    .metric { padding: 17px 20px; min-height: 112px; }
+    .metric-label { color: var(--muted); font-size: 13px; margin-bottom: 8px; }
+    .metric-value { font-size: 26px; font-weight: 760; }
+    .metric-danger { color: var(--red); }
+    .section-head { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; margin: 0 0 12px; }
+    h2 { margin: 0; font-size: 19px; }
+    .programmes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .programme { padding: 26px; border-left: 3px solid var(--amber); }
+    .programme-top { display: flex; justify-content: space-between; gap: 16px; }
+    .category { color: var(--muted); font-size: 11px; letter-spacing: 0.11em; text-transform: uppercase; font-weight: 700; }
+    .badge { border-radius: 999px; padding: 4px 10px; background: rgba(245, 174, 47, 0.14); color: var(--amber); font-size: 12px; }
+    .badge.red { background: rgba(255, 84, 104, 0.12); color: var(--red); }
+    .badge.green { background: rgba(53, 196, 125, 0.12); color: var(--green); }
+    h3 { margin: 14px 0 4px; font-size: 26px; line-height: 1.2; }
+    .summary { color: #a8bde0; min-height: 66px; }
+    .progress-row { display: flex; justify-content: space-between; gap: 12px; margin-top: 18px; font-weight: 700; }
+    .progress-label, .priority-title, .detail-label { color: var(--muted); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; }
+    .bar { height: 7px; border-radius: 999px; background: #1c2540; overflow: hidden; margin: 8px 0 16px; }
+    .fill { height: 100%; width: var(--value); background: var(--amber); border-radius: inherit; }
+    ol { list-style: none; padding: 0; margin: 7px 0 16px; }
+    li { display: flex; gap: 10px; align-items: flex-start; margin: 7px 0; }
+    .rank { width: 22px; height: 22px; border-radius: 50%; display: inline-grid; place-items: center; background: rgba(255, 84, 104, 0.18); color: #ff8c99; font-size: 12px; flex: 0 0 auto; }
+    .details { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 14px 0; }
+    .detail-value { font-weight: 750; margin-top: 2px; }
+    .latest { display: flex; justify-content: space-between; gap: 16px; margin-top: 12px; font-size: 12px; color: #a8bde0; }
+    a { color: var(--blue); text-decoration: none; }
+    @media (max-width: 920px) { main { padding: 22px 16px; } .metrics, .programmes, .details { grid-template-columns: 1fr; } .topline, .section-head, .latest { flex-direction: column; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="topline"><div>Transformation Programme / Programme Intelligence</div><div>Projected Aug 2, 2026, 9:49:48 PM UTC</div></div>
+    <header><h1>Programme Overview</h1><div class="subhead">Adaptive project intelligence grounded in 185 source documents.</div></header>
+    <section class="metrics" aria-label="Programme metrics">
+      <div class="metric"><div class="metric-label">Programmes</div><div class="metric-value">2</div><div class="muted">185 evidence files</div></div>
+      <div class="metric"><div class="metric-label">Programme health</div><div class="metric-value">0 on track - 2 at risk</div></div>
+      <div class="metric"><div class="metric-label">Critical / high priorities</div><div class="metric-value metric-danger">20</div></div>
+      <div class="metric"><div class="metric-label">Nearest milestone</div><div class="metric-value">2026-01-14</div><div class="muted">2nd Drawdown (2차인출)</div></div>
+    </section>
+    <section><div class="section-head"><h2>Programmes</h2><div class="hint">Generated from latest dated source evidence</div></div><div class="programmes"><article class="programme">
+  <div class="programme-top"><div class="category">Enterprise Applications</div><div class="badge red">Red - Critical</div></div>
+  <h3>NetSuite ERP Implementation</h3>
+  <div class="muted">PS Global implementation service</div>
+  <p class="summary">Second drawdown of Project Financing (2차 Project Financing) completed on 2026-01-14, drawing KRW 28,000,000,000 across Tranche 2 lenders (IBK, KDB, DB Insurance, Hyundai, KB, Kookmin, IBK Capital, ING, Credit Agricole).</p>
+  <div class="progress-row"><span class="progress-label">Overall progress</span><span>37%</span></div>
+  <div class="bar"><div class="fill" style="--value: 37%"></div></div>
+  <div class="priority-title">Next steps</div><ol><li><span class="rank">1</span><span>Resolve pending commercial approvals blocking Revenue Recognition License Bundle, Custom Budget Solution, Custom Dunning Engine, OneStream integration recipe</span></li>
+<li><span class="rank">2</span><span>Align with finance on integration cutoff dates for Perk, Raidu, Limbo</span></li>
+<li><span class="rank">3</span><span>Check with APC and provide payment status update to Kenneth by Monday</span></li></ol>
+  <div class="priority-title">Potential fires</div><ol><li><span class="rank">1</span><span>Revenue Recognition (AR) and related sub-tasks blocked pending commercial decision</span></li>
+<li><span class="rank">2</span><span>Custom budget control solution may not be delivered by December 1st deadline</span></li>
+<li><span class="rank">3</span><span>Custom Budget Solution (GAP003) pending commercial approval</span></li></ol>
+  <div class="details">
+    <div><div class="detail-label">Budget used</div><div class="detail-value">¥142,519,050 (Tax Included) / KRW 800,000,000,000 total loan commitment (Tranche 1: 440B, Tranche 2: 160B, Tranche 3: 200B)</div></div>
+    <div><div class="detail-label">Next milestone</div><div class="detail-value">2nd Drawdown (2차인출)</div></div>
+    <div><div class="detail-label">Milestone date</div><div class="detail-value">2026-01-14</div></div>
+  </div>
+  <div class="latest"><span>Latest - Purchase Order Sample.pdf</span><a href="https://digitaledgeasia.sharepoint.com/sites/ITDept/Shared%20Documents/Enterprise%20Apps/Next-gen%20Apps/08.%20Shared/PS%20Global/02.%20Business%20Requirements/Day%201%20-%20Vendor%20Master%20%26%20Core%20Accounts%20Payable%20(Part%201)/Requested%20Information/Purchase%20Order%20Sample.pdf">View source -></a></div>
+</article>
+<article class="programme">
+  <div class="programme-top"><div class="category">Enterprise Applications</div><div class="badge red">Red - Critical</div></div>
+  <h3>Salesforce CRM &amp; Quote-to-Order Implementation</h3>
+  <div class="muted">GoKarya Salesforce implementation</div>
+  <p class="summary">Old Product to New Product Mapping v02 workbook tracks mapping of legacy BOSS products to new Salesforce/Odoo product catalog (BP01-BP40) as part of the GoKarya Target State Architecture and Operating Model effort. Version 2.2 added new attributes (Redundancy to Power Circuit base product, Z-side Operation Site to Cross Link base product) as of 2026-03-12.</p>
+  <div class="progress-row"><span class="progress-label">Overall progress</span><span>75%</span></div>
+  <div class="bar"><div class="fill" style="--value: 75%"></div></div>
+  <div class="priority-title">Next steps</div><ol><li><span class="rank">1</span><span>Decide whether new base products (Hypercore, rPDU, Cage Build, PDF/RPP, Busway, Structured Cabling &amp; Containment, Liquid Cooling, Aisle Containment) are sellable in Phase 1 requiring Odoo service record and Finance GL income code before migration build</span></li>
+<li><span class="rank">2</span><span>Make Odoo_Sub_Line_ID__c an External ID + Unique field, or create Migration_Source_Id__c for upsert capability</span></li>
+<li><span class="rank">3</span><span>Resolve integration question: how will Odoo resolve new SF BP ProductCode vs old BOSS Internal Ref codes for IP-2 payload</span></li></ol>
+  <div class="priority-title">Potential fires</div><ol><li><span class="rank">1</span><span>15 Go-live Blockers remain unresolved as of 6/9/26</span></li>
+<li><span class="rank">2</span><span>8 blocker-severity issues open across New Order, Change Order, and Ramp Order modules</span></li>
+<li><span class="rank">3</span><span>Change Orders still non-functional</span></li></ol>
+  <div class="details">
+    <div><div class="detail-label">Budget used</div><div class="detail-value">Not stated</div></div>
+    <div><div class="detail-label">Next milestone</div><div class="detail-value">Version 2.2 update with new product attributes</div></div>
+    <div><div class="detail-label">Milestone date</div><div class="detail-value">2026-03-12</div></div>
+  </div>
+  <div class="latest"><span>Latest - Contacts_01Jul.xlsx</span><a href="https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B22B1BB74-15FA-4E15-88CD-B0B7802B3F14%7D&amp;file=Contacts_01Jul.xlsx&amp;action=default&amp;mobileredirect=true">View source -></a></div>
+</article></div></section>
+  </main>
+</body>
+</html>

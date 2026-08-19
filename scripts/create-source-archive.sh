@@ -67,7 +67,7 @@ cd "$repo_root"
 
 commit="$(git rev-parse --verify --end-of-options "${source_ref}^{commit}")"
 
-package_version="$(git show "${commit}:packages/coding-agent/package.json" | node -p 'JSON.parse(require("fs").readFileSync(0, "utf8")).version')"
+package_version="$(git show "${commit}:agents/coding/package.json" | node -p 'JSON.parse(require("fs").readFileSync(0, "utf8")).version')"
 if [[ "$package_version" != "$version" ]]; then
     echo "Version ${version} does not match package version ${package_version} at ${source_ref}" >&2
     exit 1
@@ -79,7 +79,7 @@ fi
 mkdir -p "$(dirname "$output")"
 output="$(cd "$(dirname "$output")" && pwd)/$(basename "$output")"
 
-model_data_dir="packages/ai/src/providers/data"
+model_data_dir="core/ai/src/providers/data"
 if [[ ! -f "${model_data_dir}/.manifest.json" ]]; then
     echo "Generated model data is missing. Run npm run hydrate:model-data first." >&2
     exit 1
@@ -117,12 +117,12 @@ required_paths=(
     "package.json"
     "package-lock.json"
     "scripts/build-binaries.sh"
-    "packages/ai/src/models.generated.ts"
-    "packages/ai/src/image-models.generated.ts"
-    "packages/ai/src/providers/data/.manifest.json"
-    "packages/coding-agent/package.json"
-    "packages/coding-agent/src/utils/image-resize-worker.ts"
-    "packages/coding-agent/src/core/export-html/template.css"
+    "core/ai/src/models.generated.ts"
+    "core/ai/src/image-models.generated.ts"
+    "core/ai/src/providers/data/.manifest.json"
+    "agents/coding/package.json"
+    "agents/coding/src/utils/image-resize-worker.ts"
+    "agents/coding/src/core/export-html/template.css"
 )
 
 for path in "${required_paths[@]}"; do
@@ -137,13 +137,13 @@ if ! awk -v prefix="${archive_root}/" 'index($0, prefix) != 1 { exit 1 }' "$mani
     exit 1
 fi
 
-if grep -Eq '(^|/)node_modules/|(^|/)packages/coding-agent/binaries/' "$manifest"; then
+if grep -Eq '(^|/)node_modules/|(^|/)agents/coding/binaries/' "$manifest"; then
     echo "Source archive contains generated dependencies or binaries" >&2
     exit 1
 fi
 
 tar -xzf "$temporary_archive" -C "$validation_root"
-node "${validation_root}/${archive_root}/packages/ai/scripts/check-model-data.ts"
+node "${validation_root}/${archive_root}/core/ai/scripts/check-model-data.ts"
 
 mv "$temporary_archive" "$output"
 trap 'rm -f "$temporary_index" "$manifest"; rm -rf "$validation_root"' EXIT

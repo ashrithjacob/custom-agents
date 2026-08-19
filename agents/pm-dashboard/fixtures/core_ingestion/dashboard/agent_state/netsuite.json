@@ -1,0 +1,137 @@
+{
+  "project_id": "netsuite",
+  "category": "Enterprise Applications",
+  "name": "NetSuite ERP Implementation",
+  "subtitle": "PS Global implementation service",
+  "cutoff_date": "2026-02-03",
+  "budget_spent": null,
+  "budget_allocated": "13,000 for GAP003 Custom Report for Monthly Weighted Average Exchange Rate (Signed)",
+  "budget_evidence": {
+    "source_file": "NetSuite Implementation - BRD Change Request Prioritisation.xlsx",
+    "source_path": "Enterprise Apps/Next-gen Apps/08. Shared/PS Global/08. Change Requests/NetSuite Implementation - BRD Change Request Prioritisation.xlsx",
+    "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B89BFEC50-D3E1-41B1-A32B-068E09339590%7D&file=NetSuite%20Implementation%20-%20BRD%20Change%20Request%20Prioritisation.xlsx&action=default&mobileredirect=true",
+    "document_date": "2026-06-29",
+    "evidence": "BRD01 GAP003 row: 104 manhours, 13 mandays, 13000 estimated cost, Must Have, Signed",
+    "confidence": "high"
+  },
+  "progress_update": "Multiple change requests (CRs) across BRD01-BRD16 have been reviewed, negotiated, and many signed off by DE Finance; several discounts and cost reductions were negotiated with PSGC.",
+  "progress_percentage": 37.0,
+  "progress_evidence": {
+    "source_file": "NetSuite Implementation - BRD Change Request Prioritisation.xlsx",
+    "source_path": "Enterprise Apps/Next-gen Apps/08. Shared/PS Global/08. Change Requests/NetSuite Implementation - BRD Change Request Prioritisation.xlsx",
+    "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/_layouts/15/Doc.aspx?sourcedoc=%7B89BFEC50-D3E1-41B1-A32B-068E09339590%7D&file=NetSuite%20Implementation%20-%20BRD%20Change%20Request%20Prioritisation.xlsx&action=default&mobileredirect=true",
+    "document_date": "2026-06-29",
+    "evidence": "Summary sheet lists many CRs with DE Decision 'Must Have' and Status 'Signed', e.g. GAP003, GAP001 (BRD02), GAP002 (BRD03), GAP003 (BRD04), GAP006 (BRD04), GAP014 (BRD04), GAP002 (BRD05), GAP003 (BRD07), GAP001 (BRD08), GAP006 (BRD08), GAP002 (BRD10), GAP003 (BRD10)",
+    "confidence": "high"
+  },
+  "next_steps": [
+    {
+      "rank": 1,
+      "title": "Align with finance on integration cutoff dates (Perk, Raidu, Limbo)",
+      "urgency": "high"
+    },
+    {
+      "rank": 2,
+      "title": "Check with APC and provide payment status update to Kenneth by Monday",
+      "urgency": "high"
+    },
+    {
+      "rank": 3,
+      "title": "Custom Invoicing Engine phased rollout (Ph1-Ph7) targeting Go Live 1 Jan 2027, pending SFDC Ph2 data structure dependency",
+      "urgency": "high"
+    },
+    {
+      "rank": 4,
+      "title": "Define and document over-budget workflow and approval process",
+      "urgency": "high"
+    },
+    {
+      "rank": 5,
+      "title": "Digital Edge reviews design and scope, confirms removed items",
+      "urgency": "high"
+    }
+  ],
+  "fires": [
+    {
+      "rank": 1,
+      "title": "Custom budget control solution delivery timeline risk - cannot be delivered by December 1st per initial concerns",
+      "urgency": "high"
+    },
+    {
+      "rank": 2,
+      "title": "Custom invoicing development blocked pending ARM license and Salesforce data structure",
+      "urgency": "high"
+    },
+    {
+      "rank": 3,
+      "title": "Custom Invoicing Engine Phase 1 blocked pending GoKarya CRM vendor dependency on SFDC Ph2 data structure",
+      "urgency": "high"
+    },
+    {
+      "rank": 4,
+      "title": "Custom solutions (budget control, dunning) at risk of missing CRP deadline",
+      "urgency": "high"
+    },
+    {
+      "rank": 5,
+      "title": "Delay in custom invoicing engine design driving 6% schedule deviation",
+      "urgency": "high"
+    }
+  ],
+  "miscellaneous": [
+    "Sample Purchase Order document",
+    "File is a requested sample for NetSuite AP requirements gathering",
+    "Fixed Asset GL mapping reference",
+    "Sample journal entries for Vendor Bill and Capitalization",
+    "Depreciation methods and conventions defined",
+    "Custom NetAsset user roles and permissions defined",
+    "Invoice summary spans multiple NetSuite-related workstreams",
+    "Total invoice amount across summary",
+    "File is a corrupted/garbled PO template PDF",
+    "Project identification",
+    "Solution Build Tracker used as single source of truth",
+    "Consensus reached to consolidate tax accounts across subsidiaries where statutory requirements allow",
+    "CRP scope excludes custom invoicing engine",
+    "Revenue COA mapping reference",
+    "Document prepared by Ricky Wong, dated 2026-07-13",
+    "Purchase order templates included in standard five PDF prints in SOW",
+    "Health score interpretation legend",
+    "Tax code reference list for NetSuite Day 1 Company Setup & Chart of Accounts",
+    "Vendor master data upload template for NetSuite migration",
+    "Dunning email translation templates",
+    "Document prepared by Ricky Wong, tracking BRD change requests across 16 BRD workstreams (Company Structure, Accounting, Fixed Assets, Procurement/AP, AR, Integration, and localisations for China, India, Japan, South Korea, Indonesia, Philippines, Thailand, Malaysia, Custom Invoicing, NetLease)",
+    "Invoice PDF template requirements document",
+    "Document is a NetSuite Delegation of Authority (DOA) design summary for Digital Edge",
+    "Budget FX rate maintained annually by James's team, typically updated in January",
+    "China multi-book trial balance examples for 6 legal entities"
+  ],
+  "next_milestone": "Change Request Prioritisation and Sign-off",
+  "milestone_date": "2026-06-29",
+  "latest_source": "Purchase Order Sample.pdf",
+  "source_url": "https://digitaledgeasia.sharepoint.com/sites/ITDept/Shared%20Documents/Enterprise%20Apps/Next-gen%20Apps/08.%20Shared/PS%20Global/02.%20Business%20Requirements/Day%201%20-%20Vendor%20Master%20%26%20Core%20Accounts%20Payable%20(Part%201)/Requested%20Information/Purchase%20Order%20Sample.pdf",
+  "read_files": [
+    "Purchase Order Sample.pdf",
+    "Depreciation and mapping to AUC and GL.xlsx",
+    "PSG Invoice Summary.xlsx",
+    "Actual PO for reference.pdf",
+    "BSP_DE Finance GAP004_Segment Auto-Set to Blank (Project, Department and Site) on PO and Bills V3.docx",
+    "2026-07-17 - DE x PSGC - NetSuite Implementation Weekly Status Update - AI Meeting Summary.docx",
+    "2026-07-15 - DE China Chart of Account Clarifications - AI Meeting Summary.docx",
+    "2026-07-15 - DE x PSGC - Country Data Migration Discussion with IT - AI Meeting Summary.docx",
+    "Revenue COA mapping old Odoo COA to NS COA.xlsx",
+    "NetSuite Implementation - Solution Build Tracker.xlsx",
+    "2026-07-10 - DE x PSGC - NetSuite Implementation Weekly Status Update - AI Meeting Summary.docx",
+    "DE ERP NetSuite Implementation - Weekly Progress Report - 10 Jul 2026.pdf",
+    "Tax Codes.xlsx",
+    "DE - Vendor_Upload Template-2.xlsx",
+    "Dunning Email Translation.xlsx",
+    "NetSuite Implementation - BRD Change Request Prioritisation.xlsx",
+    "Invoice PDF requirements.xlsx",
+    "Digital_Edge_Procurement_Budget_Design_and_Scope (DE copy- 22-JUN-26).docx",
+    "Digital_Edge_DOA_Design_Summary.xlsx",
+    "2026-06-16 - DE x PSGC - Custom Budget Solution (Part 2) - AI Meeting Summary.docx",
+    "China multi-book May'26 TB examples for 6 legal entities 20260612.xlsx"
+  ],
+  "stop_reason": null,
+  "complete": false
+}

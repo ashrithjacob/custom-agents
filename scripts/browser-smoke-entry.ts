@@ -1,6 +1,6 @@
-import { PiClient } from "@earendil-works/pi-client";
-import { createAssistantMessageEventStream, Type } from "@earendil-works/pi-ai";
-import { complete, getModel, getProviders, streamSimple } from "@earendil-works/pi-ai/compat";
+import { PiClient } from "@ash/core-client";
+import { createAssistantMessageEventStream, Type } from "@ash/core-ai";
+import { complete, getModel, getProviders, streamSimple } from "@ash/core-ai/compat";
 import {
 	Agent,
 	bashExecutionToText,
@@ -17,8 +17,8 @@ import {
 	streamProxy,
 	toError,
 	truncateHead,
-} from "@earendil-works/pi-agent-core";
-import { decodeCbor, encodeCbor, PROTOCOL_VERSION } from "@earendil-works/pi-protocol";
+} from "@ash/core-agent";
+import { decodeCbor, encodeCbor, PROTOCOL_VERSION } from "@ash/core-protocol";
 
 // Keep this entry browser-safe. It is bundled by scripts/check-browser-smoke.mjs
 // to catch accidental Node-only runtime imports in browser-facing package exports.
